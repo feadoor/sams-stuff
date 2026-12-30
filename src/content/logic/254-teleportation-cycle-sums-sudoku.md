@@ -1,0 +1,15 @@
+---
+number: 254
+genre: "Teleportation Cycle Sums Sudoku"
+baseGenres: [Sudoku]
+tags: [Variant]
+published: 2026-12-30T22:49:03Z
+image: /grids/254.png
+solvers:
+  - name: SudokuPad
+    url: https://sudokupad.app/0opvz6ur10
+  - name: Penpa
+    url: https://swaroopg92.github.io/penpa-edit/?m=solve&p=zZVtb9s2EMff+1MQBPqq11QULVkS0Bd5aAoUaZYs6dLUMAJGoi02sphSVJzIcD/7QIqOJcftNgwDhsTE+Xfk/+5IH1nVmbyrgRDzHwTgAQECYejZDyG+/RjqgQeXQhc8QReFuK+04mwO+7XOpUrQBZujQ3Z/X/A5K9+cPJW8AjgrWMoRQ2U9v+UKTZWcI4K0RDESpZaIszRHfH6vn1DKiwJVEumcacQfuHpCSi5e+YcolUU9L43FygzdyiJ7I2tdiJJnSPGZkCVKZamZKCu30IXjjyzVxROSZcr3XvlHr/yjCznnKC1qXiGmOJqJB14iWetKZBzpnKOZEtkeOpaqzc1MNZGdoplhEq2QKJHQlUnxbZtftzizotJMaVHO0ELo/HkhKjlTvNItKGq+hy7WE62A4VOhKm2nG6GZNJqGf9H5M13kXHH0BYnKulx+otwhoHNedlSuX6hc71bphjM7X0kk7THUpRYFepI14mWG6nt0y9I7xPRW7D106YpEosxEyjRvw1T1HMmpNTMxM9voIrZb+yAqoXnWQlGhBXvag9+Oj2HKiorDx+tvB0d3+4v3+1/eBl8p/Xw6ff3t6Pzzt+zqD3LuibfKOy2i8tPZ0UHx+kPz9VO+/8Df8/CskmlecJax5uvVx8eiPI5m+ZQcfswPoykrvep7dBk/HJy/ezcYE9sEZDIYY4IB+xgwwZMfuLLNgn9YHE8Gy+b3ZNncJOPJCprPGzPamBfJcgXNabLEdIiTMaY+BmLlANPAklGHjAwh0YYMiSHDYENC35BwA0YWkI4w8awOpR0UtLO6qFXqBCPRaEubRLEh8ZqsoCG2oms7HtvRt+NlMp5AQ+14ZEfPjoEdT+yc98kS+6EH/ijAiQ/YHwXgx15rxx5Qr+XUC4D6Lae+B5Q6TgOggeOBBzR0PAyARo5HHtDY6YcU/FHkYkXgx9TFokC9yMWKgPrUxaJAqeM0Aho4HlCgoeNhBDRyPKJA47WOD9Rz3DP6Q2cP+3V5obNDoOagrD3q5+PFzo6BElcX8YAS0trDEdChmz+MgA7d/GHc35/AzQ8IUPMLsLbfrytweQZDoIHLMzD7bPJcQXNlj+7QjkM7hvZIR+YXPhiMhxGQrb/R/4tMBuPJYIkrWdxUtZqylN/YxwEn7Z3S9fRYeyPiRKvakULKe/P27BBYu3pQzEqp+E6XgTyb/UzKuHZI3UqVmZQ6jgUrin4p32um+otTodKij7QSve9MKbnokTnTeQ/cMq0LXuXivq/Ey6291KyfIrtjW9Hmm+1YDfAjtp8xBd8c17KJk2Yfmg9J7waG5jxZNp+S5tRcrGOMgUwAz+tCi1QWUuE1a07ahf7E3DnP5pX1G+uwhcSbmMu5tSfmVhvjdqduTlpyloybS8Am9oFdbUw8lw8cu9zM91TOb4UBnQ0COoH1i2EuY6O3gmbfVrB2/M066KYO+lwH3V2H/9/WYV++VXtk3j96Af/92/GXl9Gj63KpftHoG+c2Xrd7n/6i5TveXfwn3d3xbvMXrWySfdnNUu1qaKle9LRUO9paqpedLdXPmtuobve3yWq7xU2oF11uQnUbfTwZWOtP&a=RZJLCgMxDEPvMmsvYsffs5Te/xplJEOhIBpLeomZz+cr/9+j58h95NGj0tBeHbFXdeeqMlAThV4JqEtBQxyakq/apc92bju3ZJ/V+pZnw757yL3Lu73nQ7/v3JX9buz3S787OR7s9eXF5Xk4fRHMRdIXxd7o9S8vDzmpvEfuPIfndZgvZX8ZfXWZL2dvBbmV4Hrjrw9ScWAOMsKACG4wHIC9byTq8lIczgw4k6vPQiAbgRyA6qB6b1mc1cDZnLWisw2B5r6ahA5UdwI0fNs4csOXDR82hdw0yubd0vupfX8=
+---
+
+I had a lot of fun coming up with and experimenting with this rule. I thought it was original until someone pointed me to [two](https://logic-masters.de/Raetselportal/Raetsel/zeigen.php?id=0005R0) [puzzles](https://logic-masters.de/Raetselportal/Raetsel/zeigen.php?id=0005YV) by SudokuExplorer and [a Sudoku Variants Series puzzle](https://logic-masters.de/Raetselportal/Raetsel/zeigen.php?id=00076D) by Richard Stolk.

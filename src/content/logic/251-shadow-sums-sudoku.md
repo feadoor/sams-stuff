@@ -1,0 +1,15 @@
+---
+number: 251
+genre: "Shadow Sums Sudoku"
+baseGenres: [Sudoku]
+tags: [Variant]
+published: 2026-12-30T22:49:00Z
+image: /grids/251.png
+solvers:
+  - name: SudokuPad
+    url: https://sudokupad.app/9ufjd4l3xm
+  - name: Penpa
+    url: https://swaroopg92.github.io/penpa-edit/?m=solve&p=zZVfb9s2EMDf/SkIAn3KtRVFSZYE5CFxmgJFmiZruqwxjICWaEstJaaUFCcy3M8+kKJry3a7DcOAwRZx+vF4f0jdsWpS+bUBQvTf98EBAgSCwDEPIa55NHXAgZu8FjxGV7xsiqlicNLUmVQx+sgKNGIPD4IXrHx58VzyCuBKsIQjhrQuV2imZIEIqiWKUF7WEnGWZIgXD/UzSrgQqJKozliN+CNXz0jJxQt3hBIpmqLUEitTNJUifSmbWuQlT5Hi81yWKJFlzfKysgutO/7Eklo8I1km/NUL9+yFe3aCEtFwJJu6ylOO6oyjucpTNM8feWVeq6ZAcoaYENZMhfKyi0rJxesuGLTI8iRDTHFUFUwIrrRGaQxY53lR8DRnNRfPaMpnUhlvhU5jkfESKc7SvJx3e6LXpbniSa2zkTMDdKQ27HNpsikeBNcG8hliOppN3hvHFfICOvTdMCJatda+jDWptH2T30I2IkVTjig6Qj46Qi46QgQdI0I28Qg+q9ebHlodre9pveFGT+XzrH4FH87PYcZExeHd5y+nZ19PFm9O/njt31H66XJ29OXs+tOX9PZ3cu3kr5VzKcLy/dXZqTh62969z04e+RseXFUyyQRnKWvvbt89ifI8nGczMnqXjcIZK53qW3gTPZ5eHx8PxsR8o2QyGGOCAbsYMMGT77gy3zL+PsYUQzQZLNvf4mV7H48nK2g/bcRwI36MlytoL+Mlph6Ox9oWMdYAU18D4myRUBO6BaJdFY9oEm1A4BoVsiFDd3cRcYZ7iOwjf3/hvnUSUo3CbbKXCAkDg9xttJcLiRyD1mQFLTHb9dmM52Z0zXgTjyfQUjOemdExo2/GC6PzJl5iN3DAHfo4dgG7Qx9c7ULLkQPU6Th1fKBux6nrAKWWUx+ob7nvAA0sD3ygoeWhAzSy9gMK7jC0vkJwI2p9UaBOaH2FQF1qfVGg1HIaAvUt9ynQwPIgBBpaHlKg0dqOC9Sx3NH2PSt7/bycwMoBUH3qRh7243EiK0dAic2LOEAJ6WRvCNSz+l4I1LP6XtTfH9/q+wSo/naM7Pbz8m2cvgfUt3H6ep91nCtob83RjczomTEwRzrU5TMYjL0QyM5v+P8iukt8NI0BXUpVMIFh/T7iZa04ngyWuJLivmrUjCX83twcOO762fZMj3UNF8e1aiwRUj7oi+mAgfVUD+bzUip+cEpDns5/ZkpPHTA1lSrVIW1NLJgQ/VS+NUz1Fye5SkQf1SrvvTOl5KJHClZnPTBldS14leUPfUu83NnLmvVDZF/Zjrdisx2rAX7C5hlTcPVpLtsobq+hfRv3uj+01/GyfR+3l7qpjzEGMgFcNKLOEymkwmvWXnQL3YluST/EWzOvpZHtec5EXwydPNFNb4y7nbq/6MhVPG5vAGvfp2a1FnEhH7ltm+Y9kcU012Brg4BOYH1brT2soD0xGawn/mYedJMH/ZEHPZyH+9/mYW7dVXdkzj+6ff/91fKXverJVrlUvyj0zeQuXpd7n/6i5LdmD/GfVPfW7C7fK2Ud7H41S3WooKXaq2mpDpS1VPuVLdXPiltb3a1vHdVuiWtXe1WuXW0X+ngyMNKf&a=RZLZCQNBDEN72W9/jG+7lpD+2wiRJgQWxNjW0xz7er3l/z16jtgjjx6VhI4MdFnXw7qqBNRkoS4ODSloikJL+qvmrFtwzm7ffv0m34Z8W/L9kO/KffjQ57cfh/5Q+sPoj5sXQX8k/VHMT+dcBuuZt16cz2ZODvl5z1+H3Lrnr7n1pa9vv5W8Ns61M6eDvE7mdyEnBuOxWCUPnXyDNCDTQbobzgQnC/HlWFXAUMliYbIa6Bowiwl9AGsFuoerxWoOfKOYHAN6HMxhwvC2hpe1TuHRNgHbAmwbsOWz7Yo/31/t/QE=
+---
+
+I first used this variant for the 2025 UKPA Open Sudoku tournament, in which I had the goal of creating a set of puzzles using exclusively variants that had not appeared in a prior iteration of that competition. This variant was a new invention. Initially I was unsure of its potential, but after a bit of experimentation I found that clues could become surprisingly powerful. This puzzle is much harder than the one I submitted for the competition!
