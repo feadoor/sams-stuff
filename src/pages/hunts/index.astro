@@ -1,0 +1,25 @@
+---
+import Layout from '../../Layout.astro';
+import { puzzle as why } from './why-did-it-have-to-be.astro';
+
+const puzzles = [why];
+---
+<Layout title="Hunt puzzles">
+  <h1 class="intro">Hunt puzzles</h1>
+  <div class="catalogue">
+    {puzzles.map(({title, image, href}) => (
+      <a class="card" href={href}>
+        <div class="preview"><img src={image} alt="" /></div>
+        <div class="caption">
+          <h2>{title}</h2>
+          <span class="arrow" aria-hidden="true">→</span>
+        </div>
+      </a>
+    ))}
+  </div>
+</Layout>
+<style>
+  .preview img { top:8px; height:100% }
+  .arrow { grid-row:1; line-height:1 }
+  .caption { row-gap:0; align-items:center }
+</style>

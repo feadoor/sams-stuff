@@ -1,0 +1,116 @@
+---
+import HuntPuzzle from '../../HuntPuzzle.astro';
+
+export const puzzle = {
+  title: 'Why did it have to be…?',
+  href: '/hunts/why-did-it-have-to-be/',
+  image: '/hunts/why-did-it-have-to-be.png',
+};
+
+const groups = [
+  {
+    name: 'Rows',
+    clues: [
+      "Clustered like grapes",
+      "Balerion, for example;\nWild ass;\nLike the clearest night",
+      "Driving forces;\nTrigger autocorrect, perhaps;\nProtruding organ",
+      "Substance obeying PV = nRT;\nPast students;\nLethargy",
+      "Criticise, informally;\nLaser printer requirement;\nAskew;\nExtract",
+      "Partygoer;\nNot this;\nLords it over",
+      "High-scoring areas in darts;\nHerb;\nBurst into laughter",
+      "A doughnut’s or coffee cup’s is one;\nBeehive, for instance;\nWhiskers;\nSpiced rice",
+      "One with plenty of exposure?;\nLike background music",
+      "Went on and on",
+    ],
+  },
+  {
+    name: 'Grey loras',
+    clues: [
+      "Some monasteries",
+      "A cover-up?",
+      "Protective covering?",
+      "Cheery",
+      "Overindulgers, perhaps",
+      "Move, as a painting",
+      "Holiday destination",
+      "Put back",
+      "Economic downturns",
+      "Put forward",
+    ],
+  },
+  {
+    name: 'Red spitting cobras',
+    clues: [
+      "Puts up with",
+      "Not forming an angle",
+      "Battlegrounds",
+      "Small shop in the Big Apple",
+      "Four pecks",
+      "Identify a guilty party",
+      "An answer to the question “where do you see yourself?”",
+      "Enterprise captain",
+      "Spring down the stairs?",
+      "Acting company",
+    ],
+  },
+  {
+    name: 'Yellow anacondas',
+    clues: [
+      "Not having a good nose for anything",
+      "In mythology, the sister of Leto",
+      "It's said to start a duel",
+      "Tel Aviv native",
+      "Concerning speech",
+      "Skittle",
+      "Strategy game with black and white pieces",
+      "Ali G’s ‘hood",
+      "Like the Burj Khalifa",
+      "Opposite / adjacent",
+      "A solver may ask this after filling the grid",
+    ],
+  },
+];
+---
+<HuntPuzzle
+  title={puzzle.title}
+  flavourText="These coiled snakes are everywhere; but which creature is missing?"
+  sheetId="1luAjg12pp4ln_QMG8rdsZrIoKUNHSUzzDzitKm_gSHQ"
+>
+  <a class="grid" href={puzzle.image}>
+    <img src={puzzle.image} width="1812" height="1460"
+      alt="Open full-size grid of 31 red, grey and yellow hexagons, each divided into six triangles" />
+  </a>
+  <div class="clues">
+    {groups.map(({name, clues}, i) => {
+      const List = i === 0 ? 'ol' : 'ul';
+      return (
+        <section>
+          <h2>{name}</h2>
+          <List>{clues.map(clue => <li>{clue}</li>)}</List>
+        </section>
+      );
+    })}
+  </div>
+</HuntPuzzle>
+<style>
+  .grid { display:block; max-width:720px; margin:12px auto 20px; cursor:zoom-in }
+  img { display:block; width:100%; height:auto }
+  .clues { display:grid; grid-template-columns:repeat(4,1fr); gap:32px; text-align:left }
+  h2 { padding-bottom:10px; border-bottom:1px solid var(--line) }
+  ol, ul { margin:0; padding-left:1.35em }
+  li { margin-top:10px; white-space:pre-line }
+  li::marker { color:var(--accent); font-weight:600 }
+  @media (max-width:1050px) {
+    .clues { grid-template-columns:repeat(2,1fr) }
+  }
+  @media (max-width:580px) {
+    .clues { grid-template-columns:1fr }
+  }
+  @media print {
+    .grid { width:146mm; margin:2mm auto }
+    .clues { grid-template-columns:1.25fr 1fr 1fr 1fr; gap:4mm; font-size:9pt; line-height:1.23 }
+    h2 { font-size:10pt; padding-bottom:2mm }
+    li { margin-top:1.4mm }
+    li::marker { color:black }
+  }
+</style>

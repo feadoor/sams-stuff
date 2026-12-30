@@ -1,0 +1,51 @@
+---
+import Layout from './Layout.astro';
+
+interface Props {
+  title: string;
+  flavourText?: string;
+  authors?: string[];
+  answerChecker?: string;
+  sheetId?: string;
+}
+const {title, flavourText, authors, answerChecker, sheetId} = Astro.props;
+---
+<Layout title={title}>
+  <a class="back" href="/hunts/">← All hunt puzzles</a>
+  <div class="hunt">
+    <h1>{title}</h1>
+    {authors && <p>By {authors.join(', ')}</p>}
+    {flavourText && <p><em>{flavourText}</em></p>}
+    <slot />
+    {(answerChecker || sheetId) && (
+      <div class="solvers">
+        {answerChecker && (
+          <a href={answerChecker} target="_blank" rel="noopener noreferrer">
+            Check answer <span aria-hidden="true">↗</span>
+            <span class="sr"> (opens in a new tab)</span>
+          </a>
+        )}
+        {sheetId && (
+          <a href={`https://docs.google.com/spreadsheets/d/${sheetId}/copy`} target="_blank" rel="noopener noreferrer">
+            Make a copy in Google Sheets <span aria-hidden="true">↗</span>
+            <span class="sr"> (opens in a new tab)</span>
+          </a>
+        )}
+      </div>
+    )}
+  </div>
+</Layout>
+<style>
+  .hunt { text-align:center }
+  h1 { font-size:clamp(28px,7.5vw,48px); text-wrap:balance }
+  p { margin:12px auto 0; max-width:65ch; font-size:18px }
+  .solvers { justify-content:center; margin-top:36px }
+  @media print {
+    @page { size:A4; margin:12mm }
+    :global(header), .back, .solvers { display:none }
+    :global(html body) { background:white; color:black }
+    :global(main.wrap) { width:100%; padding:0 }
+    h1 { font-size:22pt }
+    p { font-size:12pt; margin-top:6pt }
+  }
+</style>

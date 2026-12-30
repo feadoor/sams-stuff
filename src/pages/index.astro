@@ -34,7 +34,7 @@ const tags = [...new Set(posts.flatMap(post => post.tags))].sort();
       <option value="hard">Hardest first</option>
     </select></label>
   </div>
-  <div id="catalogue">
+  <div id="catalogue" class="catalogue">
     {posts.map(({id,title,numbers,puzzles,baseGenres,tags,difficulty},i) =>
       <a class="card" href={`/logic/${id}/`}
         data-filters={JSON.stringify({baseGenres, tags, levels: difficulty === undefined ? puzzles.map(p => p.difficulty ?? null) : [difficulty]})}>
