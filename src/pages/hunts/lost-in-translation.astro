@@ -1,0 +1,132 @@
+---
+import HuntPuzzle from '../../HuntPuzzle.astro';
+
+export const puzzle = {
+  title: 'Lost in Translation',
+  href: '/hunts/lost-in-translation/',
+  image: '/hunts/lost-in-translation/top-left.svg',
+};
+const path = puzzle.href;
+
+const examples = [
+  {lang: 'en', heading: 'Example', qualifier: 'lossless', clue: 'Bit of asparagus', alt: 'Polygon starting with a downward arrow'},
+  {lang: 'fr', heading: 'Exemple', qualifier: 'sans perte', clue: 'Suivant dans le temps', alt: 'Polygone avec une flèche vers le bas à droite'},
+];
+
+const shapes = [
+  {name: 'top-left', sides: 5, area: '1 / 1 / 11 / 13'},
+  {name: 'top-centre', sides: 6, area: '1 / 18 / 15 / 28'},
+  {name: 'right', sides: 9, area: '1 / 33 / 25 / 51'},
+  {name: 'bottom-left', sides: 8, area: '16 / 1 / 32 / 21'},
+  {name: 'centre', sides: 4, area: '16 / 22 / 24 / 32'},
+  {name: 'bottom-centre', sides: 7, area: '26 / 22 / 34 / 32'},
+];
+
+const clueTables = [
+  {
+    lang: 'en',
+    heading: 'Clues',
+    clues: [
+      'Post-burn lotion',
+      'Clumsily artificial',
+      'Paraphernalia',
+      'Fail catastrophically',
+      'Patch a plot hole, in a way',
+      'Stir to activity',
+    ],
+  },
+  {
+    lang: 'fr',
+    heading: 'Indices',
+    clues: [
+      'Opposé à quelque chose',
+      'Document obtenu à la fin des études',
+      'Mettent fin à un mariage',
+      'Lieu où l’on attend le train',
+      'Disant non',
+      'Fille avec les mêmes parents qu’un autre enfant',
+    ],
+  },
+];
+---
+<HuntPuzzle
+  title={puzzle.title}
+  answerChecker="https://www.puzzlehunt.net/checker#1#WGxrayHWfagIFfDf#5F4syZr2mSTo9H3Yph11h/B1WLXyaWUo#TG9zdCBpbiBUcmFuc2xhdGlvbg=="
+  sheetId="1tIL1ZjHx-j-xQQgSVtDjW5VJenHyVIUFPxNh-XJHEqU"
+  flavourText="I thought these translations would help me reach a larger area, but they seem to have had the opposite effect."
+>
+  <div class="translation">
+    <div class="examples">
+      {examples.map(({lang, heading, qualifier, clue, alt}) => (
+        <section lang={lang}>
+          <h2>{heading} <span>({qualifier})</span></h2>
+          <a href={path + 'example-' + lang + '.svg'}>
+            <img src={path + 'example-' + lang + '.svg'} alt={alt} />
+          </a>
+          <p>{clue}</p>
+        </section>
+      ))}
+    </div>
+    <h2>Shapes (before translation)</h2>
+    <div class="shapes">
+      {shapes.map(({name, sides, area}) => (
+        <a href={path + name + '.svg'} style={{'grid-area': area}}>
+          <img src={path + name + '.svg'} alt={`Open full-size ${sides}-sided shape (${name})`} />
+        </a>
+      ))}
+    </div>
+    <div class="clues">
+      {clueTables.map(({lang, heading, clues}) => (
+        <table lang={lang}>
+          <thead>
+            <tr><th scope="col">{heading}</th></tr>
+          </thead>
+          <tbody>
+            {clues.map(clue => <tr><td>{clue}</td></tr>)}
+          </tbody>
+        </table>
+      ))}
+    </div>
+  </div>
+</HuntPuzzle>
+<style>
+  .translation { max-width:800px; margin:32px auto 0 }
+  .examples, .clues { display:grid; grid-template-columns:1fr 1fr; gap:16px }
+  .examples { margin-bottom:40px }
+  .clues { align-items:start }
+  .examples section { display:grid; grid-template-rows:subgrid; grid-row:span 3; gap:14px }
+  .examples a { display:grid; place-items:center }
+  .examples img { max-width:210px }
+  .examples span { white-space:nowrap }
+  p { margin:0 }
+  a { cursor:zoom-in }
+  img { display:block; width:100% }
+  .shapes {
+    display:grid;
+    grid-template:repeat(33,1fr) / repeat(50,1fr);
+    aspect-ratio:50 / 33;
+    margin:22px auto 36px;
+  }
+  .shapes a { min-width:0; min-height:0 }
+  table { width:100%; table-layout:fixed; border-collapse:collapse }
+  th { font-size:22px; letter-spacing:-.035em; padding-bottom:10px; border-bottom:1px solid var(--line) }
+  td { padding:8px; vertical-align:top; text-wrap:balance }
+  @media (max-width:600px) {
+    h2, th { font-size:18px }
+    .examples { margin-bottom:28px }
+    .shapes { margin:16px auto 24px }
+    td { padding:6px 3px; overflow-wrap:anywhere }
+  }
+  @media (max-width:440px) {
+    .examples span { display:block }
+  }
+  @media print {
+    .translation { margin-top:5mm; font-size:10pt }
+    .examples { margin-bottom:5mm }
+    .examples section { gap:2mm }
+    .examples img { max-width:34mm }
+    .shapes { width:136mm; margin:4mm auto }
+    h2, th { font-size:13pt }
+    td { padding:1mm }
+  }
+</style>
