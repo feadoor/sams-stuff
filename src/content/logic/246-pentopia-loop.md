@@ -1,0 +1,13 @@
+---
+number: 246
+genre: "Pentopia (Loop)"
+baseGenres: [Pentopia]
+tags: [Variant]
+published: 2026-12-30T22:22:43Z
+image: /grids/246.png
+solvers:
+  - name: Penpa
+    url: https://swaroopg92.github.io/penpa-edit/?m=solve&p=7VRRb9s2EH73rzgQCLABbGDZcRLrLXOavWRZO2coCkEwaOlssaV4HknFjQz3tw+k7CqyvawosLdB0oH6+OnuI8Xv7F+VMMijgb9Hfd7nEY/45agfnuHVKDz93fUoncIY3qF2tJICfronWv3MbypXkIlhKkqYiNVKYSn0m/tnjZbzaSFyBEslQoZKWXAECzIlrHyWUmpCew4PBG5NLzEoxTM4qrLibDABfEINuRRL0kKpZw8JnYMmsIVYYSDPESqLOZRkEFwhNJDO0FOlzlSVS70EQ044SdqGzw0uFGbh/fxscHs2uJ2oaq+zrKwLObX1S8jP4bFAEMbQ2oLUgCIrIPP8FUntPCSUAjKuoCATcml22f3kupBZAa5A0CgMWgdN3lAOlMS9hlsj1iDASr1UCJr0G6kdGutz6SUoohW4wlC1bNJlqJ1BC7QIAvZ6m2X45Zf05D8syMiatPMbCGTgCY2TWXibo1sjahD5J+HTNd+e89/v7vhCKIu9ZHcG0l7CIsbZgHEWsfRrPf2aMMajtLep/4g39SxO0i2v/2yH1+1wGm+2vH4IMQrxY7xhoysWJ4k/d/32SjkLWz3LDFnrC3A2GntiQ4heI15FbcZXideX+4zR68Toctyk/Hfm9cW+ePT6cqLxrvp3MK+/a4u2vL4L2zoI8TFOUl4PQ7wNsR/iKMT7wHkb4ocQJyFehHgZOFf+v/V6yfCCRyev0f+4v7wrppVZiAwZZ/dSIzyQKYViaW/DLKmZ3c3GzlTIA6Srco6GxcFgDeS9raTu0ORSk8F25oCO+bILNvw5mfwg+Voo1QFsaP4dKJMmU13IGdl5D2eug5TCFR1gLpxTaAu56mZC7boCnOhKFJ/FQbWyXfO2x76w8CRDHvEL33LGcX3D61/jTlPi9ft4U/8W1x99y/HtaRDOeyD54dt2+OHb/KQBo37qW1QzTn2HSo4MWb+Lk/qRM1/ql5DAD1lJT8h2Uvx7RuVceuDFfjQztsrpc8X2Vba8vmkUT/eKo1bxsFU8/KZ4eFrxYKe4+Y+z+x+S+yw+SSX1Ka3jdNv8hv4P9/v/qEl92RmNTOu1F+eIzCm/kZmdNNYOP/IWmWMX+YLHRiJzyktkjuxE5oSjyBybisw/+cpnPbSWV3XoLl/qyGC+1EuPJWnvbw==&a=TVRLrgMxCLtL11kM5H+Wqve/Rm0wfU+qwGWMTSZo3u+XPf3VEEfEw2gr4mb0h7FntIgeMTgz8Ay8Iu6onOCf4J+sxNMTmidcLrGHixsrbpcxHN3Z21kY/D/4d1BpEoXv5ODhvdi+SN48xp4Il7zrr0/jGa3Z4y3mYbYjPJs5ngVe4GxhZO/CFxi8eCcDvYWhYXgWGLmrTj2XF3OXF/Uc/YGRS7Oj3lUnHtJkbT7C4E7N2TFbaRJPzdnRN4oPPKXP2lAv89QZB847/uGlmVkb0mdemo1zLWlyrpqH/lMc5q0Z6L+LA82tOemzCiNvnZc+pb/AX5qB+BSf8xQf+YhPz/KizxFng1/6xFdzUu8UHs0fzQw9564EvsDSR5+bOBe1i/cl7CY+am56h5de8gV27k1gaGp/6OmWOvR07SezP3leZn+yl7nm4SzlS0838ZHLiz6lj1XSdgJpp1Doeroa94hoN20Wku509DZ+aOaZUBiph7RyDsiu1EOjdg9Jt4IFmKkMpE1AQXoLvckD2qkCMd480W66f1yz9IBO8raXHtBJD0js7EW6+fTg6Q/xfohwMF09oJaJSTsAi5M6SNLmaukaAG92M/H7QQgTfjII+YXId8dlkBNh7AC+TH+/zxc=
+---
+
+The fourth of eight puzzles I wrote for a Secret Santa puzzle exchange in 2024. My giftee named "Pentomino puzzles" as one of their favourite kinds of puzzle, so I had some fun creating puzzles in a variety of different styles that make use of pentominoes in different ways.

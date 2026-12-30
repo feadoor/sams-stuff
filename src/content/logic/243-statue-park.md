@@ -1,0 +1,15 @@
+---
+number: 243
+genre: "Statue Park"
+baseGenres: [Statue Park]
+tags: [Classic]
+published: 2026-12-30T22:22:40Z
+image: /grids/243.png
+solvers:
+  - name: Penpa
+    url: https://swaroopg92.github.io/penpa-edit/?m=solve&p=7VfBbuM2EL37KwgCvbGBSFqyqFvqNr2kbbpOsVgIQkDLTCxEFl1KXu8q8H77gpR3HcXPlwJ7KwSPqKfhzCOHTybbf3faGcYF4zMWRyxinHGWxBFTUcQ4n8WDiY7XfdXVJiOLTnc7Q+60e2bXu25tXUYWekPmerutzUY3P99+bkzL2F2tS0OMLtekXeutIY/Obki3NuSp+mgastTNM6mazg6Yq1ak9W3dkcaSbm+Hbq2/OUN0Q8zqyd9XRNc12TW71qxIaeq6JY/WbYgmbdU81YaUtmlM2ZkV0c7oK/LOdrqrmqfQ15nH2pTh8Ri/an1AuzerKzIP4fZVtybLWpfPpKxcWZuWbHZtR5aGhKTLzz6Z7/2TmIeo5anffl11ZtyvsajvFfvr5oY96ro1k/w4y8Ukp5wyKiijnBZf+sWXnFKWFpOX/l320j9keXFg/T+nZnpqLrKXA+v/DJYH+yF7oXJKs1wwOjB6WFDGC0bljGY5f4tOOURjhMYJQpMIojDbDGabwWypgCgcWwqZpSnyVZAvjyRy5hHkxqMZ9lbQm0N6XAgYREyht4RzxyUmKDGTKWYS4zmJMZMEp0xwypmEcIpThkqez0ko5bm3wkwUro6CBAWHTASHgxccMhGCo5Rielyubfj0elgEOMHwDMMphhWEYwHhIFMAX/DGvBPMO8G8g64BjL1TTDCVEFYXYJxS4ZQKzmCcwCAxHmWc4CAzDuEUzmCcwhLHmGDCYeyEw6IlHPJOOEyZcJhSRbA6KoJlUBFkoiI4eMUvwJCgEnDwSsKFrCQmKGGJlcRMsC4V1qXCulQx5h1DJlzEkDgXMeTCRQyz8gu652IGS8QviJaL9EJ8vES5jOBwuYxgnbjEK4lLvJS4jADPA+tvwi5IBHuf5QXrZbC/BhsFGwd7G3x+C/Z9sPNgp8EmwWfmt1mTSS6nYat8fsX/4/7ym9jFzj3q0lBG53aztW3VGVpMXmhr64f2+C7r3M6wADW7zdI4moXd8ADV1m7rqjEjsHpqrDPwlQf9CQH4L61bvYm+13U9AoaVM4KGf+8R1Llq9Kyds/sRstHdegQsddfVpl1X23Ek03RjAp0eU9TP+k22zWnMhwn9RMMvl4yzqT8gqKy/Zv3v2egIwfq/s5f+j6z/4A8I/jDBw3IPTqLwa/57831471vzAeRR4Q8UQ7vw54mchiE/lM627QDeZXl/z6hP9UsI4Jt0Yz8aeqTin0u7WVYeeDUfw5t2t7LPO/oty4H11wPjxTfG6YmxPDGW3xlLzFgcGR93Ybc/gK4qDkMlov98QPtBn6lPR7FZd9Lbq6VkHdKcdVh2R/xMXtadC8knPNeSdUhO1p0pyjogKuvOdWXdJWn5qG/V5Vm9FZhPdaYxn+q1zPJi8hU=&a=VY/LDcUgDAR74ZwD+AN2LSj9t/G0k9OTolGyjBfn3rHmGs9Y0+ERV8CEJDYhphnE94/4gRktJk7SkFvcJBt/l3joPHQekuK9aCumirYmaZLmlpZvc0KHAXWjLZIl39iZBV1nrtA17aoONYRWC82EvFTGDySfklMyCx8dlGT2LK1TUli1e7zP/XveHw==
+  - name: puzz.link
+    url: https://puzz.link/p?statuepark/12/12/i93100933109b3j0023j102331099310093110233j009312//p
+---
+
+The first of eight puzzles I wrote for a Secret Santa puzzle exchange in 2024. My giftee named "Pentomino puzzles" as one of their favourite kinds of puzzle, so I had some fun creating puzzles in a variety of different styles that make use of pentominoes in different ways.

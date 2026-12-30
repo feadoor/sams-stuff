@@ -1,0 +1,15 @@
+---
+number: 250
+genre: "Hexopia"
+baseGenres: [Pentopia]
+tags: [Classic]
+published: 2026-12-30T22:22:47Z
+image: /grids/250.png
+solvers:
+  - name: Penpa
+    url: https://swaroopg92.github.io/penpa-edit/?m=solve&p=7VfLbuM2FN37KwgC2bGBSD1sa5c6TbtIp506xWAgCAEjMZEwFOmS1CSR4fn2gpQdRbFrswVm1UD2BXV1fJ88lK/+q6WKIRLaTxygAGF7kSDoRZhE7htsr5vacJaCX9iTXNUUXbSmkioFS9qABV2tOGuo+OH6WTCN0LKiJQNaNgwUjHMNjAT3UjWgYk+yqYVk+hx8kMA8ylcq0NBnYGRbVGdkAdhXJkBZ0wcpKOfPVkVFCYQEuqIr5sB3DLSalaCRigFTUQGkKJiF1qLgbVmLB6CkoaaWQrufK3bPWeHuz8/I5Rm5XPB2F2XTauNsCm0TKM/BTcUAVUo+alALwGhRgcLiV7IWxqoo50AqU0kXJihrtbVuHz5WdVEBUzEgGFVMG9Dbde4Ar5k+R79dXaF7yjWbZNtK55MMYogggQhimH/rlt8yCNEsn6y7P9J1d5tm+QZ1fw7L2bBcpusN6j44iZ38nK5hEsA0y7Dr8a6fQY6gS+22UFJriHCO4DTyBM5iC9zumaPA+Q4YHAfO54PFo65xEPZBnjSJo8QzHRy/VCg4gZwTT5sEkyH140gyGzI6jgyDHfJE3UmfkUfhSZx41pMkvhmFux6drFIYTIfKH/Ue4nDI/bhNPPXMPSRzX+9R7IuMI09uhEnk2fdw6m1zNuuRpys/9yV7hLEnOyIc+yKJt00Se+7PKEw8z5AoiocqHbcZe1cp8T1toqlvjyLvbkbz6Q55okpxgD1txjjw3PNxRDzrGUczzx7F8cyz73ESeZ5LSYA9GZf0p41HnIn3/kxC372URKEX3zeou3JveeLkTZrlqAudvHQycDJ28tphfnLyk5MLJyMnE4eZ2r8Rk0kWJwj/iyt+R7+j39H/J7QdU5atuqcFgwguZLOSujYM5pM11JLf6u2z1KiWIacSbXPHFEzdvNOruJQrXgs2UtYPQip28JFVsvLhEP5OqvKN9UfK+Uih3dA7UhW1KvhYZVQ9uneH7kjTUFONFHfUGM50Va/Glpgw4wAMHYdIv9A33poh580EPkH3zUKEUWRHwHnaXaDu53Q0JKLuY7rufk27z3YEtOMidge+A5Hcnvovy0/uuV0teiUOcjsy9uvcTozZ3hup+z3NuhsErasfnQG7hI38yuA2FHtfyOautopX9eif6LaUX1q487JB3UUf8XIX8WyIOBwiDl8iDg9HTLYR9328vf4O4c7zTd+J4D+P4N/pRf20JZtUA99ebSWpDnFOqsO02+r36CXVPpGsw30uSXWITlLtMUqqA6SSap9XUv0TtazVt+yyUb0lmHW1xzHr6jXNsnzyNw==&a=VdNJbgMxDETRu3idRUsc1DqLkftfI9DTKoDxYXBSuUh/v5/xPJ+fz3gm1uEYKDICb7wPp+yUnYkL92GYFrJ5aUKqTHNSfb6HJVuyZX6Zs0SW+vdSdnt969pnwnwaF97ImTCH7/PBgYGJhXpDJERCF52TzknhbDUt3rrWRPGlcundXqRz7qMknoGFpzeoCq9HBCbeyMIzLXgYPAweBlXBvWjxZT49wbHgVbxepye27BanKqlKe0+O5XgwMFGc2uRe0pYpkiZko8oS51jWUZJ8yz5qk8JcskvX0vXqemX5ltTWE9h4Kssey+2VqyuXVjwsGyweFp3FsbLNorPoLDqrTHN7RVWt+13lC0pIq1eJfj7W9oYrbP+idn89oPGU9ITE029t7a/SoZpcXnVeHs1NYZd+/44uhcT1nXuH3V732e6zFS5vOBA76PO8oGX41U7Gb3bAbscabGGvz+/P99/n9w8=
+  - name: puzz.link
+    url: https://puzz.link/p?pentopia/23/23/jcsclbi3o9i7ztci4zscy1q5gfu3k7k1zrci6kdi3m6u6jbo5obo8kcr4i4k4i7l9nancmcq8k8n2i8n6ziak9o7k1zn5q9m7ncnbzk/35/24v8/24tc/24tk/24nk/24no/24nc/33fo/33f6/33uc/337m/33rk/33de/33v8/23vg/349t/34b6g/34p4o/347kg/34pi8/345t/344v/34jp/345lg/349lg/34bkg/3497g/34si8/34t4g/344ug/25ta/25lq/25ml/25ll/25na/16vg
+---
+
+The eighth of eight puzzles I wrote for a Secret Santa puzzle exchange in 2024. My giftee named "Pentomino puzzles" as one of their favourite kinds of puzzle. They also admitted to enjoying "unnecessarily large, yet neither trivial nor exceedingly difficult puzzles" as a guilty pleasure, so I thought this was a good way to hit both requirements!
