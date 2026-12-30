@@ -1,0 +1,16 @@
+---
+number: 90
+genre: "Skyscrapers"
+baseGenres: [Skyscrapers]
+tags: [Classic]
+published: 2021-03-24T04:30:00.004-07:00
+difficulty: 9
+image: /grids/90.png
+solvers:
+  - name: "Penpa"
+    url: "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVRNb+M2EL37VxAEemMDS/6IrNvWTdpDmu42KRYLwQhoibYIU6RLUkmsIPvbdziya8l221PRQuZ49DiceaTm0f1RcytYFIXfZMKGDDw2nQ5xRFGMY7h/HqVXIiUPm53LLd8K69iH2pfGAsYrMufbrRIV19/f7bRwjH1UPBeEE11XS2HJypqKRMQbMiNSw5/geUlyoRQxK+JLQdZWFsQZ8Lkn4lnYHbHmhXBdkNyoutLwpz2X2rVr94nFK8+92hGjc3FFbjozECkLccxtxdYKJ7R3QGtZS1VIvW6rQ8VSyHXpv4vnbUVVC0dM7fsppC5kzr0gJTCDze7+zONIzjVZCuKE0OSlBKOM2YQKXBmwIUduLDDYGsgCSNidsYfN4QGFoK1x0kujD+cSqFyRn4Ed7OlYbqlMvsGAZykg0Yq4iivVjxElMA5B1RX79faWrbhyYpCF7wzPYpDRiDIaw4jo4it1dWE2Nf2K8GwxeGt+S9+apzRbvLPm96P7kL6BvU/f6GhM04yOKaQLKRgdTQNw3QGSAEyOwHh4AkzjAIyOQHJ9kmOGEUDzAEQRhiQdJMaYLjLGmO6qCcZMO0gyOeEftcU79KJk1qMDO49w/1/Q3qKN0T7C8bBmhPZHtEO0E7R3GHOD9jPaOdox2uRwvO+DQTZO2i/Uea7/X0jonQdsF3JvLHQe9ND+fQ4Ss4JC+1Bn1JOr7QquAppi8zHEWoXS1Nt6j4BYtkrqfphca2PFxakAimJ9KX5pbBGSdyZeQBk9oL37elAuba76kLey984taLaHVNyXPWDJPdyTrpTbfiY4kz4Bz/sU+YafVKuOe34f0FeKI4tZPGFJ0OYsbT6x5ifozY6IWfMJGumXtLkPMs0odC22HgaNwL1p3RjczzgfwHkbOQT3vp0Pq76A257K01274mOaNY+MhjI/4JLg0so8A9GWRnjPTbWErWS0cxjtzP6COZSAtv+AbA8Tf885uP8x51nQZ/gOw3++HP/9i+J1LzFjL6oM4IPQ+uhFRe3xM1EBfiafUPBcQYBeEBGgpzoC6FxKAJ6pCbC/EFTIeqqpwOpUVqHUmbJCqa64ssXgGw==&a=RZLbySsxEIN7yfM82HO71BLSfxu/LflwICDISJ+02Xy/P/n/+ey1JD9ydItDWwI6Mlf3koZuKajSv43+7WLQEIWm7KtqT53fa9CnyZwWe7TJ1SHXXp9t9lszb0OeL/p90+dKrhv97uR7kO9Jbhh98e7x7vHvXuRHkxvD3lzk5nv+bOZzmK/3+9XbW8pcvb5yciuYrwTf+djOp44FaGx4Q2E5iy/pDL7gs/fyztxbm4ZcOigZsGQikAXYGQrnAHZmXvRZeSnVCBRvvZBr3lrBbDa0g9IBZrNhDLnhqx+++eGyKaCn0TdzYPev9vsD"
+  - name: "puzz.link"
+    url: "https://puzz.link/p?skyscrapers/9/9/g4g7g5g5i4g5g7i3g2g8g6i7g8g2h"
+---
+
+Here's a large Skyscrapers puzzle with relatively few clues and a tricky resolution.

@@ -1,0 +1,14 @@
+---
+number: 1
+genre: "Hidden Clone Sudoku"
+baseGenres: [Sudoku]
+tags: [Variant]
+published: 2021-03-22T05:37:00.012-07:00
+difficulty: 6
+image: /grids/1.png
+solvers:
+  - name: "Penpa"
+    url: "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVVdb9s2FH33ryAI7I0NJMqSLb1lXrc9ZEG3ZCgKwQgYm4mFSqIryU3sIP3tPfeKRuSPbQ/DgME2eX1EnXP4cXnbzdJ93qgUnzhWgQrxieOAf9MxfQP/uS260mbi12K5tLWYla624qZ/+3LTrVyTiRtTiZlZr0tbmfrd1ba2rVIfSrOwwoh6U93bRjw0rhKh6JxIRVGjs2axErZad1uxsGUpWie6lemE/WqbrWjc0w96Jhau3FQ1RaZeintXLt+5TVcWtV2Kxj4WrsaQujNF3foXvZx9Nouu3ApXL+yFuFwuiw6DTVluiaxbWfHY2K1oV2ZtRbVpO7EyX2G37t8E6xpPXWWfVraxwpathW3/YrEkkqcCs990sNoZIm+Fa2DqobQL/nshbjF6wQtWGViBv9Ksxdo0XUFOmIEpXVM8FnDX+7lQWj0YKI5yvwnzUS5DqaTGL5Tzb7LfPvmN4XQ+etn9kb3s7rJ8/qp2f76FN9mL1FOZRXg35S4KuBuHfaf7Luq7MXex72LuEnodVNeeiiVD9tGz5WRrDxBhLqMBkByPgI9cpm8AyeVyPABYZcCRwGwuJwOAVQak02PZKXMMSNNjlTA49h4GrJMMEM1IPEROeDTPcDChUE+O/IYRFvhwTMQ8Q62IeYZa0SkPL950j2BbwuwF7Sduf+ZWc3uLA6B2Ebc/cRtwG3N7xWPeY0vDaaLCFLQajGmqdIilRIxeaY0jQLGOlY6wohRHU6VjLAvFcah0golQnIyVnsAwxZOJ0imWl+I0UFGA6RP/FPyB5w/AH3r+EPx0tlgL/HQ6KR6Dn44Ha4E/8fwJ+KeefxpAq+dHDy0sI/OQf4/rCLHn0eAZzou2j+MEsefX4B/6odzhGP7pyPM6QDfyPhNaBz+vBLqJ102gO1yfxOsm0E28bgLd4bwo3ziGbuJ1E+hOSBeb9pG3bsbtmNuEt3RCGT8a5fBLl/nwE/+/ELrN+goirl1TmRK3mv8/s3XXWIkLTbauvGs3zQOqiMz4OlSM9Re8zLpm45HSuTWVhINhxWPtGnv2EYF2+Xhu/L1rlkQ+ePCEq/oAaL9sDDwOoUXRLMpDqGuKg/+mQUk7QCrTrQ6Ae9Oh1LarYn3IhDU5NNCZQ4vmszlSq97m/DqSz5J/OZ1MFY6pXKTZ7lLtfulv831dUbvfUTp+y/blhepHLqWK+MbgoRrh+7fwIz+naOYLQ4D42scIPyHsV+fuqkc+ZPnuVklS+5HfplBWqI6+tvD/havuMaVcDhalf+K97SVw/i/PmiYtb5r8e9MU9qYpOmOa5vIfm07nr35TeIPk31XvvvD++3v+Hy+OZ59yrjmbdYD3iXeIns0wj58kGfCTdCLB04wCeiapgB7nFaDT1AJ4kl3A/iLBiPU4x8jVcZqR1EmmkdQw2fL5dw==&a=RZFZCoQwEETv4nd/JL0tZxHvfw1N1cCA8Oika1Hv+5H/c+2VUpd8LNlgi4MjfbiXDLjFQBUFTRJ0CXB4ros6Vd6r0VeDetMfg/v2y/OFPR3UsY3Ub/lcGrOMUZ/yOFgiyDcO3Tg5XDzg4gWdMyICUySso6ALvmYyPYtTo1uySy3Ia0Neis0yuBQrFSv1wkqzUhvk7TDrgKDZuvm1hy4TnBIuwxLTcJlT4vys5wU="
+---
+
+This was the first puzzle I ever wrote, and it was, to the best of my knowledge, a novel Sudoku variant at the time. My style has evolved a lot since writing this puzzle, but some elements of it still have my signature on.

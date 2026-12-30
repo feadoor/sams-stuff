@@ -1,0 +1,16 @@
+---
+number: 35
+genre: "Yajilin"
+baseGenres: [Yajilin]
+tags: [Classic]
+published: 2021-03-22T14:44:00.005-07:00
+difficulty: 4
+image: /grids/35.png
+solvers:
+  - name: "Penpa"
+    url: "https://swaroopg92.github.io/penpa-edit/?m=solve&p=1VVdb9s2FH33ryAI7I0t9Bnbesu8Zi9Z9pEMRSAYAWMxtlpJ9Ch5aRSkv73nkmwtyRk2oE+DLd7jo/txSPletX8dpFEiDOibpgIWn7MgtVe0OLNX4D83ZVepjN3KD2VVNuL80O20ydi1rNlK7veVqmXz5vKpUa0Q1ztZKNbqWrGNqqoWkHU72bEG9lGzlu4X/h40MG2QbasbWVVPTBYf5EY1HZNNwQojH5lkbdlsK4X45k3ZdMq0atOBYpXWe6Q2+rDdwVK9pjOqZfqBIZmlDKSVDXmret89ubJv2ao6wG8jm0Z37B5yragfopWta9QeaUgFpWgO9b0ylHQkvWxIWmdkud11DMeiiKKAsinKjezgWZSGtOrmrfj14kI8yKpVs9yf6nqW85ALHuEK+foz3+j6vuSfc/7kzhk8X8+e+z+y5/4uy9cvov/zCBdHeJ098yTlWSx4GjoTObO0Zhk44+6FQeKtCwnjM2eT2Ft/P6UwpL/y6XMe3UFsSJLXrhR2cBcPKJQlryEFCeQ1CCQ5k1wkbRJoZRIXDDkvA+f2jSP5VGHI0VaIG8bStqb5aIujWGw3zJ6x3tr1wq6RXW9w2KKP7fqTXQO7pna9tD7vcFTRPETzQGiEjAs00xJHQHi5FHGAgsCwwNi09Zkf8TxG7NzjSOC3x8g5x+kSjtCcicsDK6IUGyOcJsC+bgL/rziaw9/np9jI54+RP8HhWX/K6fmE/BfeBzm/YWiLfS2KjZ22OIT+2OWHFTH9VwgnKbDLH8P/Gw4X8Hd7sbGhyx9HCXiPY/Jx5waLWH9u0H/EyB/5nBQbUV08hPf2Uazsmtj1zD6iOXXLbJbHbtiNP+n/j6MBstL1Xrdlp2hS8FZXd+3BPGCE8qwzByUs5SYYz+z8cRTNTppZQ7dy22ijXrtDnCq24AYpnPu9NsUk9yOG74hwL5sRtSnNphpTnSlHv6Ux+nHE1LLbjYh72eHF1O7K/TgTRvdYQCfHEuVHOalW2y1b4mXGP3F75fiXn4lwQVN4mfXnov+ZxsVxaIv+d4zhX7L+iqZwzrmI7SywThHguyN8b+8TWjkyDICvaCYBA94CunO5u3TMb1ne39BbQPQ/2miCvNZ/Q6rTQb/dewPE4DjcnfZQ6I8H7xvScDu3cn3IV81Uymsm+V4zQaeZ0FSz39R3ax6+6yaCl+sX9yiC//gSdO+q7x/h/zpDPvle0+bYboP/EuhXWg7ssbdO+ZP+An/SSVTwtJnAvtJPYKctBeq0q0CeNBa4f+gtyjptL1I17TAqddJkVGrYZ/l69gU=&a=TZNbrsMwCET3km9/xMbPtVR3/9vomTBRr1QxIwcOYLmfz1XvehViKNaj2Jpi3Ir9OZnKiU7okzD0acothaP8M66/Itxdau0loQ0/7dF7/Xwj7/Gb82OPtkgvRh32aHOOeNUcaaX+8WjQ71kAdqv2aJgjdri2kf8y5btrQ/n/fHdtqNZ7yXdzdPbyxR7uK97w7mL016PTu4vRPb90uq8Y00wxhntJh/Olw/NLX6YY03conZ5ZambcRZul6/mdA2+NaD+5KN6SBSPnx/XsyoHvEomcCgl/PWUkhQaeGZi3RUwhaSaFpJUTsMrM+XAr5+PAt4N4P2RlLct5N9zKHhys7EGDnTwarKxFdtbSYGUtsrMCrCkgTlbs+6XgTk619ajz4rEGbr3onBVroiB+/qrVq9f/5ff7+wI="
+  - name: "puzz.link"
+    url: "https://puzz.link/p?yajilin/b/10/10/k42e2122b41v4222h1232v31b1112e31k"
+---
+
+A not-too-tricky Yajilin that has some deductions characteristic of the type.

@@ -1,0 +1,14 @@
+---
+number: 8
+genre: "Little Killer Sudoku"
+baseGenres: [Sudoku]
+tags: [Variant]
+published: 2021-03-22T08:12:00.005-07:00
+difficulty: 7
+image: /grids/8.png
+solvers:
+  - name: "Penpa"
+    url: "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zZVLb+M2EMfv/hQEgd64C71j65a62x6aBtsmi8XCMALaZmIhkpjqkY0dZD/7/mfErCXLRYCih8IWOfppNA9SM6zbjb1vle/TP46VpyCpJPH48v2AL6IeftdZk5tUXGQNZvF7luemEledifO22doqFVe6EHP98JCbQpfvLnalqZX6mOu1EVqUbbHCK7eVLYQvGitmIisxGb3eClM8NDuxNnkuaiuarW6EeTTVTlT260/BXKxt3hYlSbrciJXNN+9s2+RZaTaiMneZLaFSNjora/eic2ee9LrJd8KWa/NenG82WQNlnec7MtZsjVOsodGFUujqHlY3mb4jRVG0dSPqtqCQSf8uezQlbhqdv1eButV5bSYLWjr8lpOF9KWSAS5fLr/JbpHlN8az5eR5/1f6vL9JF8sXtf90EK/SZ4yX6bMMojOZLmTgSRiUvieXMBdNieGmz2asB7s/WOgHxOI+CtgcHvRY6DNL+ixKmIU9FnnsFtp9xm79vo8I09AecvE5oy/IKKQIpkrqCrt5cwUl8kemR5BsH8MpvR4cQd+jTEc0IJocUw5gRKcRaDSi8UlKizOkSO5XTjHg8Rr7qPYhj7/w6PEY83jBOh9oe1FbwRmcIHbMKphh7UieeSr0Oo5ZhfgAWA7AQ8dD8NjxGDxxPAGfOj4Fnzn7SQhfWGj2NYWv0PkK4avjmOGr45jhy/EQPHY8Bk8cT8Cnjk/BZ692Ath03CP7WF6Wo2FeHpaS5QQyNobls2E89I2xPFMhfVsk+8jLx3dLcgR9KgmWoU+lwDL0++sTO/3Yh4xPg2XE2c8rdnHGiDN2caIbhjHFiU37zFs35zHiMeEtPaPCnUwW8O+K/8fv7P9FqCl1nVpc2qrQOZqTu5+bsqmMRF+Stc1v6ra6RbeWKXc1xazrjzJtqtaR3NoHar0DteyutJU5+Yig2dyd0l/ZakPGew++ojkPQP13qxFjH62zap0PUVNlg3uu1AEpdLMdgJWms6zeZg9DS1iTYQCNHoao7/WRt+KQ88tEPkm+0J6CRPkRdf1Zuj9X+9+oSx6OB7X/EyfAH+nrKUHHwEJyy0HHYNUA4oeD+JmfkzTvoO9Bvnw9GyB/gdzvXfuP6WJ/rSR5+5nfJlEW9hEBd9HQ/doWK6S0kL1F6Z642OgccG3v/K2gw0PQJHZBkzQKusuFYu629Obivw6aj90Xtym8QfLtQ7h/fP27Pv9m43hyJWerk1UH/Fp4Q3qywhwfFRn4qJzI4biiQE8UFehxXQGNSwtwVF1g/1BgZPW4xiiq4zIjV6NKI1f9YlssvwM=&a=RZJLaoQxDIPv0rUXsePnWYbe/xqTSCmFAZGxpU8J/+fzK/+/H11L8keOqii0xaHDsy4ZqIpBTRq66VOXgoZsaEpctc2zOfctuG9/86LPmhwbcvciZyu5u7m/h3m+uOfKXDfm+qbPnXke9HuSE69vOP+PoD/+5kVfPF4M8/LxUsnP1zeHvnp9S7lXxr3a5JQzrx6vEj28MfbBNBbCQjELQ+RpfBNP4Rt4+l7uqXtjkrdNhyH59plYyULmKYrNAejUvITXsjgrvnkv+Jo3bIOhNwxNQgcyO4EdzsZ54mwSvilkTiNs5oDup/b7BQ=="
+---
+
+This is the first of two puzzles that I wrote in a hospital waiting room after an incident involving my son's foot and a tin of spaghetti hoops. The second puzzle was scrapped but would later be salvaged.

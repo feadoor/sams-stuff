@@ -1,0 +1,16 @@
+---
+number: 131
+genre: "Simple Loop"
+baseGenres: [Simple Loop]
+tags: [Classic]
+published: 2024-06-28T04:16:00.000-07:00
+difficulty: 4
+image: /grids/131.png
+solvers:
+  - name: "Penpa"
+    url: "https://swaroopg92.github.io/penpa-edit/#m=solve&p=7VZbT+M4FH7vr4j8bKjtpLe8rJgC89JhLzBCKKqQG0wTkcQZO6GQCn47xxeppO1qV7vSPE1Tn3Py+dzi5juq/tFyJTANzXc0wgRTuCYTYheNIruIv27yphBxcJ2XdSGChZQ1PmubTCrAeBnMeQ14yauTxWslNM6aptbxcFi3XXda5NXTsP5N29gCQoc0NN/1lJCQwIfWRqdruiaMkCmhkoSaPLYEnyu+CXig82oNZStZneRVI5QWaQNQYJIFmyxPs6DmWgsdNJmS7ToLxLNQr4Eo6+Y1SEVRnOLfLy/xIy+0GCT+oZaDBDGE7aJo+Y5SWa5y9J4g6Fi8AIqWg233V7zt7uNk+Ya77ztzujOv4y0KxyiOMIqYVePQqciq2cSpqVMzqyhxEZSOvPb3oUtBQ5eDRsRrHzfy92OXlU5dEUao1y4PI26fMZeHMe/HXD3GvB/zfr4Oi3we/ygs8vGRj498fOTjIxMPp3AVb0FSK++svLSSWXkDR4W70MpzK4mVIysX1ufCylsr51ZGVo6tz8Qc9mCQhGP7oh67Rr92/suO4cEC3vjgSqqSF/Dez2VZS503whAAaVnc61Y98lSg2FIIW6xqy5VQPcgQ0pAHxY1qPZavK6ks793Onrt4WPdB57+S6mEv+YYXRQ9wI6wHpblKiz7UqLx3z5WSmx5S8ibrASvewLjTWV73M4mq6TfQ8H6L/InvVSt3z/w2QC/IrgSGLg7NcJnF3Rnuvsa9SYS7P2G6fIv9QDITJkEIfijDlAQ8MAPzYmfe2n1jzR1ICdhX3gbzDkx3NPcLh/wRJ92NmXC4+2KjjYlK+Qzd2jB77xoA4NOJuB3dPsin1vtSMwbP/qHncNezMV3PxjrSs3mU/93zborvtTtbvrnfgvzL8f7TxtuLp5tURxkH8BHSAXqUXR4/IBjgB1QyBQ/ZBOgRQgG6zymADmkF4AGzAPsbcpms+/wyXe1TzJQ6YJkp9ZloCXL/Nuw/BLQcfAA=&a=RZVbrgIxDEP3wnc/aPqargWx/23c49a5SEg9KnEcRs7w+XzL51XfvdSopb4KPOAwr1Lfz4+DusO71Pr+cczLlR7VWnFYWxv31ups9pJnc408g7rDnOkVmsf9xd39Q/OkFu5ZzzzNs4m7tbrr1B3Gt1sr/0bdYc7h+q4ae4mH6zuzpZd42qtrttTCM7V4zqynx+Q78eBML/Fy/aA+vcTL2sFs6SVe1k5mSy/xsnZqNmvFj7Xyn6nlfPzM5f/4OSzu0le8rV2a01rxtu/SnPYV79TSL33F29qHOR9rxdta3W3PwFzxtlZz5Qxb9dbCkfncmtO+cGQ+t+a0LxyZz605U7u4T+2Gb738o97MyCeU9cOquf2DnGfPw85kkPnsediZjKoZ3F/cUqsZUotXuzlRv1COD+Obfcjwv1bsPEeTl33FI+s7fPdOvWNYiy66+3P+11ObNW0Vbyk0bm8ulFrRLv1qICeaC+2MqBanmWXx3kBOMhfKrGgUbw/kPHPhjeXw7+PwBo2Ws0Dr9mMkT8Dq2Bdyllkb+0LOMfZ2o60zSbPn+q5avJfQc/tx4T1hNdwZcj5ZC3eGnFNWwtsBOaNcKJmiXbwjkJPKhfZChO/topH0ohbSTe9pIZqr1mJ4GUBbayucVNDeMnZk5ae384v/gd/n+wc="
+  - name: "puzz.link"
+    url: "https://puzz.link/p?simpleloop/13/13/g800300001p0300cg1g0200801o03s0fu0"
+---
+
+This puzzle was written to accompany a tutorial I delivered for the technique known as "parity bouncing", ubiquitous in full-loop puzzles.

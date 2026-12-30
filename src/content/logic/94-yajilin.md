@@ -1,0 +1,16 @@
+---
+number: 94
+genre: "Yajilin"
+baseGenres: [Yajilin]
+tags: [Classic]
+published: 2021-04-06T02:23:00.006-07:00
+difficulty: 9
+image: /grids/94.png
+solvers:
+  - name: "Penpa"
+    url: "https://swaroopg92.github.io/penpa-edit/?m=solve&p=vVRdb+M2EHz3ryAI9I13kCg7tvSWupe+pOlHUhwCwTBoi7F1J5MuJTcXBbnffrOkAkt2ihYoWggiR6Pl7pDSbP3HQTktZrgmExGJGNc4nfhbRqm/o+66K5tKZ+xefSqr0ojLQ7O1LmO3asfmar+v9E6Zd9dPRtdC3G5VoVltd5qtdVXVgKzZqoYZzI+W1fS+6N5BAbMO2TbWqKp6Yqr4pNbaNEyZghVOPTLF6tJsKo315l1pGu1qvW5AscraPVI7e9hsMVM90zhdM/vAkMxTDtJKQ9F6t2+eQtn3bF4dELdWxtiGrSDXi/pOzn1dp/dIQyoohTnsVtpR0oH00pC0xqlys20YjkUTRQtKU5Rr1SCyKB1ptea9+PnqSjyoqtajvDvVxSjnMRdc4o754itf292q5F9z/hTOGTxfjJ7b37LndpnlixfR/n6EsyO8zZ65vOBZIniS+GkiwzTx02zmpzT2UxxH3TzFjOU33XLIWUJMTJIWIVXO5TI5UpQ259Ey6lEoQQt7UVTuJBeVJqq30Mug/AMOkigO5xI4yIuzZ4z3frzyo/TjHTYv2sSPP/gx8uPEj9c+5gO2Fk9mIp6imESBi/SIZ4mIU8gnjJ8+TnEGnh/3MGJm4w5fgMfefDxypmnHT3sYMTNswtdCnmmXZwp+GngppZBJyIkZOGiQMulhxEh8AMLjmZAXQbPH41BLygjx+CI+T3zEMcyb4MBfsXxdi5hxFzNG/glpwCF99Ec19+PYjxf+CKf0d41GuYT2wYWz+j+fyShzu9vbumw0OYLXtlrWB/eAVsGzxh208FRwKs+8zwJFPYK82Q8rN8Y6/dYb4nSxAddLEcJX1hUnuR/RZAZEaKkDal26dTWkGlcOnpVz9nHA7FSzHRAr1aAB19tyP8yEFjUU0KihRPVZnVTb+S174mXEv3B/5/gb6MelbpNm7aVofyQbHpuTaH9Fu/kpa2+o2+Sci8R7zAdJwA9H+NG/JzQPZBwB35DXgQHvAcO5LK8D80uWt3fU7UT7vV9NkO/sn5AadNBz6I8g+v0RuzoU9vOhC4ypY1x6rV38q2Cq0wkm7Z1ggkEwoVPB3Y7+S8Hp4iV8h+gfdvrQsP99X/xb43/pjGbd0Wu9Hwn0G34DezTWOX9mLvBnNqKC504C+4aZwJ76CdS5pUCeuQrcXxiLsp56i1Sd2otKnTmMSvVNli9G3wA=&a=RZFNDkQhCIPv4poF+AN4lsnc/xpTUswkL/aLttgXP59heoYMM8O6Zi2JZddmXCxXa8nxlfKqmE0pr6mJ6WOormao7maoObly1p5Sa0+pnWZo+2fIzEfrklJm05WFLlVXZaFJkcnmfNg3TyGbp5DNtpDDu2HfTVsO7z0qhwmQM4EN5+SzXhbkbI3gCVKIsx+CQR+CQZ/vlwAFb3MXZxYU/F9seFNK8j8wNtkKY5NZjO0pES8LSjZA8LI9gpftEUzeBrntg9RT1ivPZ6yzeut69f/3/QE="
+  - name: "puzz.link"
+    url: "https://puzz.link/p?yajilin/b/8/8/41f22j10b21t41b11j12f31"
+---
+
+Here's a small Yajilin which packs a punch.

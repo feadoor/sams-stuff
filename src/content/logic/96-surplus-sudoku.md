@@ -1,0 +1,14 @@
+---
+number: 96
+genre: "Surplus Sudoku"
+baseGenres: [Sudoku]
+tags: [Variant]
+published: 2021-12-01T07:57:00.005-08:00
+difficulty: 5
+image: /grids/96.png
+solvers:
+  - name: "Penpa"
+    url: "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVVdb9s2FH33ryAI7I0ZLFnfb5nX7CXLujVDUQiBwdhMbFQSPUpqEwfpb+/hFVVJtodi2Abb1OHR/aR0ruu/WmmUiPEJQzEXHj5BMKdfRN/+c7trCpWxd63ZF22N60Z/bMVl22y1AS1LtpT7faFKWV1cP1eqFuJtIdeKSVa15b0y7MHoknkXMdtVjWZKrrdMlfvmma1VUbBas2Yrm453HgiopKmZepLrpnhmukK8XcXUJ2WemdGfmaw2bK2Ltqx+8Je0WyFGoWTdrI7MddsUu0ptWHJBCY163OnqR/Hb1ZV4kEWtZrnr9W6Wc48L7uPn8bsvvKZm+Rei07vZy+GP7OWwyvK7V3H4c4DvshesN9kL92OekbVHIQRfEIGI34jUEouBCMgiGIjQs0Q4IsgiGohoYYl4RFDQkUtMFqO0CQUdpU3IYlRpSsS3OtCQR219oPWKVp/WW3QtDgtaf6Z1TmtI6zXZvMFheItQeEHEMx8RgyMcOhxGwovQoMVRLLw46XCcCC9BWxYnqfDnc8K4Ct9DMxQHvvb4CMM3cL4BfAPnG6TI1fniilzON8IrH/tDzHnH4wrc8z4wjoXwAjhwOAAOuzjpCCcLgb2r30f9na8XoYbE1ZCgBvswyGaErU3c14leItdLhF5i10sMm9TZpPBNnW+KXtKuZlyBXd5khGPYJM4G8sbe5UL80MW3eUOXN0SuaMjVnw+dZ8/bfhPbLx74e3rsS1oDWiN6HWJak14sr7NZ7gc0b/oPXob/emeV3E0qdqNNKQso2u2XqmqM4hAzr3WxqlvzgGnFMxoFgrhuCvGsMa1jCq33dohMzHaPlTbq7C1Lqs3jOft7bTY2+OjGZ1kUE6KbzhNqvTPrYko1ZjfZS4PJOGFK2WwnxL1sMM3r7W4/jYQzmRbQyGmJ8qM8ylYOPb/O+BOnXw7BRCK2kzLNDpfi8Es3Y/qRKg6/40X4Nesnqx2dOcfIoblBpj7gmwG+p/sWLd24mgPfOAz4AbA7nNV1Z/g2yw+3gttsP5G3hbzUn1BvV43dr3V5j45yPjqT7o6rrU+BN/nye0UvhqIt7Iq26EzRtsT/uejU6sw+j/n3/7L+/Zz/J+J/crLT5qzyQPfim7JnVeb4E6GBP5GUTXiqKrBnhAX2WFugTuUF8kRh4P5GZDbqsc5sVcdSs6lO1GZTjQWX382+Ag==&a=RZDLDQQhDEN74ZwDhHxrGU3/bezEPqyEZBH7xYjneeV/lpr4kqUuORJiIyUx0nI/uVt0xOHdkDNSAGwjaQdbLDgkbsSduCs4Lw4bt6AXxEPREAUvN5blwbKklwY8G1yxvRR4GYDiO3sj2QfJZqQZaUdDx4fPP7w/"
+---
+
+This puzzle uses an uncommon trick to get started, but once you find what you’re looking for, the path to the end will open up.

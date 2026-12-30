@@ -1,0 +1,16 @@
+---
+number: 144
+genre: "Yajilin"
+baseGenres: [Yajilin]
+tags: [Classic]
+published: 2024-07-04T06:31:00.000-07:00
+difficulty: 6
+image: /grids/144.png
+solvers:
+  - name: "Penpa"
+    url: "https://swaroopg92.github.io/penpa-edit/#m=solve&p=1ZVdb9s2FIbv/SsEAbtTE5G0rI+bofOa3XTdRzIUgWEEtK3YaiTRo+SlUZD+9r6HZCLJztABvRpskccPyXNeUj48zd8HqfOAhfSNogA9PrMwMg9PZuYJ3eeqaMs8867lp6Is6uDtod0pnXmXsvLmcr8v80rWb94/1HkT7Np232Tn5/tD151h8t35/scHu+58dc5C+haCVYytGFszVnC2EuGK81vGV1NADrIG5Kya8iK43MlN7jWqyr11XpYNTK/dydar0d8rr6HxjRvDljylIW6ralmWD57cfJLrvG49WW+8jZb3nvSaot6WOdbXb4q6zXWTr1sgr1RqD9daHbY79BSvbnXeeOrWgzODNHZa1DQ7r/btgw175s3LA+atZV2r1ltBrhH1A5+buDrfww2pIBf1oVrlmpyOpBc1SWu1LLa71sNp5YRoQVFvirVsMXNTaNKq6rPgt4uL4FaWTT5ZuJe0nCx85gc+x8P85Rd/rapV4X9Z+O74wf3l5LH7M3vsbrLF8ino/urNpDcvs0dfpH4mAn/GbDc1XcxNl8xsZ6ekFrJQuN6OstAOM+64sK6YsL5YRPMQ7YOLBvU30M9oB0sbmVA4QFh5hEjRESJ1hMQAGffh0D2pXvh8OMvsgNjAmdkNecOp9sy4G8+jXR5FNTs+YW4PQ0YnQf5eYuBUWPaI9tq0F6blpr3CKwo6YdqfTRuaNjLtezPnHU6U8zDgFIzDI2ewI2eDcwgjW0x7PuUBJyHGFrDjnk+xObIj3AovHLdEhIMwNvgs7PnU+YnSnkfwOXNrI8SdJT2PnM5ZjFvHaZslsPGSyE6g/9mOoT9x82PiTj/x2K2N4TNxsWLESlws4rFbm4CnjifQnLq9pIj7bCdxIELnM0lgWw1gLzZPQ9jOZ0rc6QHHbzd/GghmY2EctvUPNrB5ILg9N8EEbKvfcGbPH+MDDj/8eS24sOdsOHN+eNpzgb1ETo9A3Mjthbhw2iLoNxx/oo/mrzQ37dS0M/MXi+mOmEwWwlaM8Sf6/zG6Nueq2qumaHO6H/1GlTfNQd+icPiZuWMDw+zFPUJUMuiq9rNWHxwrtrXSeT9yND3fbMfQzl8pvTlyfo+iMwK2Zo/QutDrcoxaXYx+S63V/YhUst2NwEq2qO/NrtiPPaFkjQW0cixR3smjaFW/56eJ/9k3z0LgpAXVnjTr3gbdL3QF9qUq6P5A8fk1cxWLCtDCx11oLjQzk8N815sfzThZcwtZCPuDs2Few7RHc/Pekt+zRXdFBTDofjKryfQr9Q/UWjH02woAGJyIHWkOG3V3cHMZ3dBvv6FZ9JrJtJrJekUzbeW7NQ/L/JHgdPlk30b4H+u/rcvfX4e+eZF8dgmn9Ks5B/xK2oG+ml+On6QY+EkyUcDTfAJ9JaVAj7MK6DSxAE9yC+xf0ou8HmcYqTpOMgp1kmcUaphq/etfTr4C&a=RZPdCcMwEIN3ybMf4r9zPEvo/mv0U0+mUJA4SzrZpO/7Ke9V71rq3Uq9ChysYT7gj/mEb3NmzfoqDWeHN+s1a9Yrr9/mnPfj5bz35I0OJ1O8O1N548yld44yjlfa7s7CaY18wxrhXOb0HM4Xn+6s2XCOME4OvnE08KDfj6ub7ygM79L+aY0wvEv7zy5lnxz5gh4/DlrPVXsqYOopVotfD/D9ge7TUdyTJ/GLwNyRQc8XANyPWL8E4LsDvjlhkduI8O0wzpwBkY7JaTpgK3UYV55iXLkXeZit8mQD5CvbA0+2x7gzD+O2bpfHs1127mDglIdYfcZJHaMMfcOi+sTzoni3h4C+5Yt/wf/3+QI="
+  - name: "puzz.link"
+    url: "https://puzz.link/p?yajilin/b/10/10/i31m11b11c11i21b30b22f12b41b12i21c21b21m42i"
+---
+
+The main idea in this puzzle is one I've seen a few times in two different guises. This puzzle uses them both, so hopefully after solving it you'll recognise both of them when you next see them.

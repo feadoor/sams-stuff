@@ -1,0 +1,14 @@
+---
+number: 151
+genre: "U-Bahn"
+baseGenres: [U-Bahn]
+tags: [Classic]
+published: 2025-01-23T02:50:00.000-08:00
+difficulty: 7
+image: /grids/151.png
+solvers:
+  - name: "Penpa"
+    url: "https://swaroopg92.github.io/penpa-edit/#m=solve&p=pVVvb5vIE37vT7FCqu5OWkfmj43NuzRp7k2v9yepqgpZ0RpvDAqw/i1LkxCln73PLKQY7NP9rifDMjwzs/PMmJmt/lcLLbk7o2s+53jit5jN7e0tF/aedb+bzOQyYh+nb0Va8vPapEpH7FoU7ELs97ksRDl9/1TKivNLLR6YYEYZkedPLFFlKRMjt6yU5kHpe2ZSrepdiqdkiSyNlhVTd6xSBb3nefXGu2APaZakrBBPbKNFCVFpZmpdkm5TG6splWGp+CKZKJ/YVootk+W2OnvjXeI6Z0leS6ZqU2VbaYPtdLZlWbnNEmEQM1UP2AauJivwaukoDTZ7BZtyx/KslKxKxV6yn7MzeYasEq0qy69lRVJltMh2qbHmBHRMf2GojBS6QsgTm2tEh2Wi8rqwWWVWi1JlyAj1IJeewU8VPIwwmSrP+O9XV/xO5JWcxAH+HNzrSey4Dnc83K6z/uokqthkztfYoS0egTrryXPzV/Tc3Ebx+oU3H3tx2YvX0TPWD9Gz48+dyO7p2h25s/DGQEDA7AAIRxahBQ4slrMxMHZxZ9ZkgLgjJ9ddjBFvNUb8I6/AJjBAbAaHsYJx1u58yBDVcW2NPlONfOhi6hv8YGy/DlhCDMitU82GqgUxg4o6bqQKieLpDcPvseA3UlEasd3uSEX5QGW7+1CFDK5sHp5db/D388a366VdZ3ad2/W9tXmHjD0Xs4GK7eFb81bcC0CL5MDnHpWK5HnIvRBJkhy6mCMgQfISvqvOd7Xivtv64sl9r/XFk/tB64sn9+ed7wJ7LpadvITc7bMAhxCfjI01G8alalrZg9zxDMGT6mXlAHK3fwhuIT4rK2P20afrIelPNvULuwZ2XdiShNQvk0m8audm+1v9B3m6XPGpG3y/gYHesn1HVQhqr2Oz9pqijq9w4HFy7a7WrrX9P8HpEiFbqY9GU+a61ncikZgoF6rYqyozkkaLU6n8tup0kR1O3GJlXWykHkC5UnsaS05kdN1h2a5UWvaakbnc7oZga79Rejva/AGnzgBoD7oBlGQ6yYeQ0dngXWgM6AFSCJMOgI0wOBSrNNsPd8KRNiRgxJCiuBejaEWf88vEeXTsHfuoPmr+3Kyi5pw3v7Zz6HXG8+ZPzO3fouYDje3YsQ2PVrVGHsR3vfjJ6km66IYZBg/GfCtD/AyxHxvNH1Hc3NCZwZu31pVEp1BfwLIlQe/tGQPgoBKtpqq36r5+HZw0bM4t187llfC8J+z3hElsCZN0gjDlYQnbv/H2/Q9x7s/FEd3V+qX9D2b/6sA8PBh+bLj+47R57NpM6ZOdBvhEswE92VUdftRYwI9aiAIedxHQE40EdNxLgI7bCeBRRwH7m6aiXcd9RazGrUWhjrqLQh02WLyefAM=&a=RZFhDoUwCIPv4m9+jG3yHmcx3v8atlJiYtIvnYXBruu26/CxzcdpfhgYOuJjT/HPfLoY3lzF/v/+Ia8phrf0D3NTPrWz5KVezO1mnG/0exneOYp53j452oe30ftl6NZ9yKG+9LoO9dQs1NDsrBfyqZ2lhu5MDezrZaiyiSjXWJhVhKK9ArOqUbTgRC3utTAV35bK8Ck4Ch7p++4H"
+---
+
+This puzzle was written for an instance of an event in which people were encouraged to submit puzzles in genres which had not yet appeared in any iteration of the event. U-Bahn is an old genre which has often appeared in German competitions. It can be quite intimidating and has a high difficulty ceiling. I learned a lot about it while making this one!

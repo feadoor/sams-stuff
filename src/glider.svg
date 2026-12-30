@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="33" height="33" viewBox="0 0 33 33">
+  <rect width="33" height="33" rx="7" fill="#bd378f"/>
+  <defs>
+    <rect id="cell" width="7" height="7" fill="white"/>
+  </defs>
+  <use href="#cell" x="13" y="4"/>
+  <use href="#cell" x="22" y="13"/>
+  <use href="#cell" x="4" y="22"/>
+  <use href="#cell" x="13" y="22"/>
+  <use href="#cell" x="22" y="22"/>
+</svg>

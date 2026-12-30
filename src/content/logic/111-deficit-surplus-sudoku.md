@@ -1,0 +1,14 @@
+---
+number: 111
+genre: "Deficit/Surplus Sudoku"
+baseGenres: [Sudoku]
+tags: [Variant]
+published: 2022-03-29T12:05:00.009-07:00
+difficulty: 3
+image: /grids/111.png
+solvers:
+  - name: "Penpa"
+    url: "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVRdb9s2FH33ryAI7I3brE83evPysZc06WoPRSEYASPTsVBJ9CipiRWkv733XpGxZbsINqyQRR8dXp17SfHc+p9WGiViuKJIjIUHV/AuotsLQ7rH9prnTaESdqFWeZY3v89asynams3apf7SimnbrLVJ2EyW7FxuNoUqZfXr9bZStRAfCpkpJlnVlvfKsJXRJfNYo9kZyyv4UzJbM1Vumi3LVFGwWrNmLRumviqzZUY/MlktWaaLtqzgr2pkXtV21mqqJ5k1xZbpKlO//eJfwO+jesg1xD3mzZqt1CNEgWrFYkpSM1i5Ww0zNrbPQwn6qpb5A0xP5+z97Wz+Q/VSg9aRuNuit8WvL6dOXdxeXYmVLGo1Su3WL0Yp97jgPtweX3zjNe05/0b02WL03H1Mnru7JF28iO7vHZwlzzDeJM/cD3lC0R5JCB4ESIDiKxEfRIQ+EsGOiCZIRDsiJo1wjyCNPdFJhETsCCjGo5I+03hFo0/jHCoWXUDjBY1jGiMarynmEhbihYHwIkjsg2KEGFZGGE5rBOkQB3h6HQY+cBjiAxvvAY+7gjj0Id5qhuABXDriGGImLgY1YX2EY8CwG4h91LH6PsT4NsaHGNxTyovx7l3IFVn9CHDsciG2NcRQZ2zz+oBdnYjxw7naYpsXvPuKA1yL00Te5o2gBoex/sjVCfGBjUfsoz5s9ifa8nMaQxpj+hQTGt+5Q/YyGqX42usFKf8rxnPetxN2o00pCzjv9vlcm0qZvWdVNUZxOPq81sVd3ZoVtBiekHEEcX1j4EljWssUWm+KvBqG5Q8VmPfkFJJq+XAq/l6bJYrvTTzKohgQfXMdUFlusmJINSYfPEsD/W7AlLJZD4h72UArrtf5ZqgEezIsoJHDEuUXeZCt3K35ZcSfON2pL/AkT7CxnCXdVHR/9q3BdSDR/QXf/33iGhF2mpRzEZFVKdQHeLmDn2ge0bntMmPANxYD/Ayw35276z7wQ5J2c8Ex2x/0NkJe6q9QcF8NPme6vIclpXxvU/oZW5tLAQd4erJozGWLDnZFI+yLRnSiaHztJxd9hvbCDzJ+u8P/L60VPjq20O723/j/yXpQm5M2BNo5ccietJzlj1wH/JG/MOGxxYA94TJgD40G1LHXgDyyG3A/cByqHpoOqzr0HaY6sh6m2ndfuhh9Bw==&a=RY/BCQVBCEN7mbOXr4kpZpn+29g1Hj4MPPRNAj7Pjf87mYETJyt6wMhBBweK+lDpqeCfxV3KAZQd4BwYv0GvkwNMO5YdYUeua5d1etnYie5sOaBclJ1gp3Zc+qrnkPsC"
+---
+
+This puzzle was created during a short speed-setting event on the Cracking the Cryptic Discord server. It’s a bit of a one-trick pony but has a cute piece of logic to get the solve underway.

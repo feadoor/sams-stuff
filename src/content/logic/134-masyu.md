@@ -1,0 +1,16 @@
+---
+number: 134
+genre: "Masyu"
+baseGenres: [Masyu]
+tags: [Classic]
+published: 2024-06-28T06:00:00.000-07:00
+difficulty: 3
+image: /grids/134.png
+solvers:
+  - name: "Penpa"
+    url: "https://swaroopg92.github.io/penpa-edit/#m=solve&p=1Zbfb6M4EMff81dYfva2BgJJeDn1utt76fZ+bFarFYoqJ3EDqsGcbdqGqPu379hwlwI+nXSnezgRT4aPx+Mh5juK/r1hipOA2k8cE/iGK6GxG+EycYP217owgqfoI9PHhlw1JpcqRZ9Yia5ZXQtesurd7bHimuTG1Dq9vKybtr0QRfV4Wf9QMp03lwG1HxrRJKIrmtAQRkIXNIArgkGLMABIyXvFnhFDuqgOgqNKVu+KynCl+c4AQkLKGplcyeaQwzdHO14ZxTWSD0jL0t4LoWGGGVQzrWHmj2j+xNUR7Qq1E/wCrWGtS1Y22iDTqArJCm0F2z32MRqxao+MYk9cIA3fxSGHyMHedi9Yxgu4VVD0nttC7JzNON7lIKd5nvPCQKa3O9paigrBEwjOYJms/szq2/GC/HxzQx6Y0HyW9Ue2mWU4xMSNAG++4Z0stwX+lmE4Ff4CFG9mp/a39NTep9nmlbSfz+7y7H5KT2DvnA2c/ZqecDTHaRYQ3FV9f4tJsCF4bmk4oQtfbBz6aBL5Miy8eRcrH1166Sr2UXjpfEUENPHiwI/DwIsj7wMGc+8TBvOlF8f+3InFo2g4mRt3PqGzazg+0kbOvneWOhs7e+tiPjj7xdlrZ+fOJi5mYV+A2SyLutYwvOL/H7OKuIV3H91JVTIBCriWZS01qM9KAWsp7nWjHtiO49SJiThWNeWWqwGygrYywqlRTc+KQyUVP8+Mwvn+MIRd/Faq/Sj5MxNiALpWPUDdwQ+QUcXgniklnwekZCYfgC0z0NZ1XtTDTNBQhwUYNiyRPbLRbuX5mV9n+AW7kUXwu0e2zazS9oq0P6WDnkTaX6HPfEz71mR7TYbdGw7vZwYRJAT3w9n94uatd93BgIJ/1/vgfgV3IJX2lzRr17bXkfZHt9q6uJRPUK1b5u67AgC8+UW6Gd3s5WPTxzqRXf1NzdG5Zut2NVvPU7N9lH9d87mfj8pdbV67s6D/uNH/R03lpZebVF7FAfaIDqhXXT2fCAz4REp2w6magHoEBXSsKUBTWQGcKAvYX4jLZh3ry1Y1lpjdaqIyu9VboWUY/lsdG7yZfQc=&a=RZPbrcMwDEN36bc/YsvPWYLuv8Y9rGhcoAAJWTqi0+R9v+X91OcptfZSPwVfS32aPVqnfeCX/aDn1vH12FN7bg/6bHu0XSa9DZa8dlbmfx5t5mhnkOnn4VRzpHdX47yR9fpwftXuLu0J5xG7e6/Y4VlpuF8atwftnhW7O4N4w7Pide+Vdt9FOpxTjHn7YfRbR4fvKJ3miD3NEWO6R3o56nUPMX1znPNSCJ+OEvk/IX4SSORdkJE3J7yz40aeUug5izgFC5yByH4KOGen4FRgZ84CW7kDxMo+ENM1+vJ5IyvzAVuZANjKpwVs+nSVnXvB7twBduVeZLk2y8nMYI8ndjm5F+zOU8Q8wfQhyOrddZV9mQbZmUaizwHLDsMhH9einLwocjKYRG/+h+/t//f9Aw=="
+  - name: "puzz.link"
+    url: "https://puzz.link/p?mashu/10/10/030630906020606070101030100i210200"
+---
+
+The advantage of writing anti-symmetric Masyu puzzles is that they are automatically Ura-Masyu as well!

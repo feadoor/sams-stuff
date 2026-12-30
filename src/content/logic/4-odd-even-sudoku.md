@@ -1,0 +1,14 @@
+---
+number: 4
+genre: "Odd/Even Sudoku"
+baseGenres: [Sudoku]
+tags: [Variant]
+published: 2021-03-22T06:54:00.010-07:00
+difficulty: 4
+image: /grids/4.png
+solvers:
+  - name: "Penpa"
+    url: "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVZNb+M2EL37VxAEeuNuRerDkm6pm/aSptsmxWJhGAFtM7ERfaSSvEkcZH/7vqHoWB8uAhQ9FLbp8RP53syQw3G9W5f3O5HgFYbCExKvMPTsJw7o7bnX9bbJTMp+X69/PP9qCnbVrjzbNZuyStmVztlMPzxkJtfFh4vnwtRCfMr0yjDNil2+NBW7rcqcSdaULGHbAl9GrzbM5A/NM1uZLGN1yZqNbpj5aqpnVpWPP6gZW5XZLi/I0sWaLcts/aHcNdm2MGtWmbttWWBK0ehtUbuFTs486VWTPbOyWJmPbAaBmuW6use6x22zgV93lYHytlplhuW7ujkQsXK9diz1QZgcPLm+/nunq8F6+FEcCD4KJW51VpvJ3OVyMZlzyQVX+Ei++MbbXeDfLJwsJi/7P9OX/U06X7yK/V9H8yp9wXiZvnDf5+mcTzm2iygE9wMCwPgGhASA7w2ICIiOQGCBoANMCUg6QDxQCRICwiMgpUU6ulJ5g0VSyYGQVGrI41ukoy3bEHtzbIxxF7FBvqkjOdKm6AtSFNB6X/B2f28uMAlLQloxRinyERpR+CN0SvGNUafWnoY3lDweoTHlY8QQn/Q3dv72GZKTUSTO38Fc2qERKj0XxgCWzrcBrE66IRUdoQGM9P9iN0HZ8RpHV+x9O/5sR8+OoR0v7JxzbJeMIyHJVwXeJBFK4kTAxrdQJE+2CoXyESXZfixUCG/JDqVQEXJNdhQINcV+kj2dCpUgULITT/geckz8Mfg9x++BXzp+CX7l+BX4A8cfgD90/CH4I8cfgT92/LEHrZYf39BCbiwP+e9w5cN2PAo83bgol9aOYDt+Bf6uP6rND76RB6frQ9d3fkaUBxdXBN3I6UbQ7eYncroRdCOnG0G3GxedfmtDN3K6EXTp/Cts2me7dTM7BnaM7JZO6a6aTObwl7pJ9xX+vxC6h9s2xi7LKtcZ7mP3e2aKpjIcVzGvy+ym3lW3aGU8tRc5zjuw9nrnaVPtHJKV5QP1pd607V1RVubkIwLN+u7U/GVZrYm88+BRZ1kPaIuuB7X3QQ9qqm3vt67QV3tIrptND1jqBr2+3mwf+kzISd+BRvdd1Pd6oJYfY36d8CduP3M6mUIG1OiSdH8m9r+2rerQEcX+DzS939JDY6TON+f2zsGNYacqmOdH87N9TtbMdT0P9qWzYX6B2bu89p/S+f5acFL7ya4mk+flVzjcekO/V2W+REhz3klK+8T5dpDA+T97z2n/6DSZrdNknXCaYiGne1f8f+t0snh1m2I3iL//v6PbYP/dPf/uxfHkSq6sTlYd4EPh9dGTFebwUZEBH5UTCY4rCuiJogI6rCtA49ICOKouYP9QYMQ6rDHyalhmJDWqNJLqFtt88R0=&a=RZHLjYZADIN74ZzDTF6PWhD9t8GOzeqXkKyE+HMI9/3I77n2WpKX/OmWgaYYtL5+y4aO+NG9pKBbGqoSUKN/u+hR/Wp18jTI06RPi1xL9u2/bvJt6POFXG3EKLewBbhxB1OMOitXLODGpgPvAXo44PFVjI4CLBq+GATlgj038lKBTt4km+84WQuw4mQpYGUwFI9RgdjmpzQv3dyzje8chuaVOsHsQkIzbwzN4eSQOfxdw8nhN8y50vnBzws="
+---
+
+One of the problems with Odd/Even Sudoku is that I can never remember which of squares/circles is supposed to be odd and which is supposed to be even. Here's a puzzle I wrote which solves that problem.

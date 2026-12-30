@@ -1,0 +1,14 @@
+---
+number: 126
+genre: "159 / X-Sums Sudoku"
+baseGenres: [Sudoku]
+tags: [Variant]
+published: 2023-03-07T05:24:00.004-08:00
+difficulty: 7
+image: /grids/126.png
+solvers:
+  - name: "Penpa"
+    url: "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVZ/b9s2E/7fn4IgUKABlETUL1v6L2/aDC/QZd2SoSkEI6Al2hYqiR4lJbGD9LP3jqRnK7YyDMOAwRZ5fu4R7zlSvlPT5fJb5zCG3zB0XAcsJ4pcfTHm6QtRFz63RVuKhLAwJufk7vSmqxpyY1a46NqlVAm54RW55KtVKSpen35a16JxnM8lzwThpO6qmVBkrmRFGGkliUlRwyR4tiSiWrVrkomyJI0k7ZK3RDwItSZKPr7zLkkmy66q0eJ1TmayzE9l15ZFLXKixKKQNVDqlhd1Y2+04cQTz9pyTWSdiTNykedFC2RelmtcrF0KMpdlKR+LekEeuCp43RLVlaIhmMc6eed9gC8mfUr+Pyd3pGj0XXb5FSaXQyIolFzvpJL37Dw8j09slO1vENusRNYWD6Jcn5Cqa1oMJLg6tsbdmQlvd/uUXJCs7ASB1JsiF1rIQhUYPy8y3oJqhJquInJukisURLizcps9vejNpEI9Eu6G9PNCoTKpt/lxKZTYpWvW0YvKZpt9c+b8cnXlzHnZiFGKzw58pqOUMupQDy5Gp9+pecrodw3H09Hz5rfkeXOfpNMXZ/P7zpzszJvkmQYTmkQODT0zRXqKfDON9TRmZjLMiWFODDM2zNgwmWuozDVceK7tbNjMM3TmWb5v+b7lB5YfWH5o+aHlR5YfWf7Y8sfIh4yuISMfuCn1YGOY3hqHBnBXSv09ZKw5LNghjGkIBO0gWANX8vegSENssg+ZtcItBDJY8gzjVz1e6dHT4y3su7Px9fhBj64eQz1+0pyPkIIHdcEbhzTx4IDHoePFrrFj1/Fdg8Ps+J7BYXZ83+I+4KHFQ8Aji0eATyw+ATy260c+xIL91LEmEAv2XMfyIZbBYYZYBocZYlncBxzPSMcCHM9FxwJ8YvEJ4PF2HQ/WtLiL6wfWDvp5uXCe2o7Ahv3V9rivx42tHTs+s3kxyIvBaaMdAB+fbm0DP7D8APj7+xNafsjAhuPVNujczyu0OkPQGVqdUMl9/L94cGhf9NFd6jHQY6SPdIx/tNEohfj2f/vnZ/zfQrCemDZDrqWqeAl1xf6+FHWrBIWSQhtZ3jedmkN1o4kuSI7GTKGiSas6i5RSrrBv9GjFopZKHHUhKPLFMf5MqhwX33M8QmfpAc0fHQeN+1BWqKzsQ60qer+5glbQQyreLnvAjLfQj5tlseqvBHvSF9DyvkT+Ddpcf+1dzi8j+kT1lfrQ8yMs13GyuXA2P2Et2dV1Z/Mr1Oufk801luuUUuBipdAkD8yPO/OL9qN1aUDmgn1tbTC/gml25f6TQT4n6ebWoRjnf/puNGklH0Co0YG/M1nNIJWU7m2G8dimsw0Bz/2Flrt1bEVjLCva34lG04hG64hozOVfFh1PX8xhsL/TMalazPh7D0qA5wX6YiewOpaPIRdUigEXdtshF9S+ARd25SHXsELs3kOuYYXYEoZcwwr128Cgb1ijfmsY9A2r1G8Xg743dOJbyKDvDZ34tjLoe0MndpZB3xs68e1n0PeGTnxLGvQN6TRvU//8ZeYvu+OT7StSHW0tAG+7Sx892kYsftBJAD/oGRjwsG0AeqRzAPq6eQB02D8APGghgA10EVz1dSNBVa97CYY6aCcYar+jpNPRDw==&a=RZLbqYMxDIN36XMeYsfXWcrZf40mkuFAQTi/9MkN+X7/1v/vI3sv/ayrsg60lkB7+VPZq6DzXZR+OauhthLqy6Cx4qmeUaNfnXkN+jSZ0+nT6Tub3CPsPTVzc7ZNrgnzpszZIdemz6bPgnw/PHeb2Zn3IN+TfC/mvNkTm/wQ8qNmbvpy8zyF/FTyc/5/Grk5fck+Y42xxTdCLmC7Ajkb34Vf4O77OHfdh4mDKfgtHLng1UcCfReFswG7a76G2TKLhw1L8QmUwFIKZrGhDLByoCtQ1Ae5NlDaEehAoBPO5jV1X+Z7an8/"
+---
+
+Some time ago now, the Cracking the Cryptic Sudoku community experienced something between a fascination and an obsession with "159 Sudoku", which spawned a whole new subgenre of so-called "indexing Sudoku". One of the first things that happened was the combination of 159 Sudoku with other common variant rules. Previously, I had only seen 159 Sudoku appearing in its pure form, but the combination with other variants, particularly mathematical ones, made some interesting properties of the indexing columns apparent. Here is my take on the combination with X-Sums, one of my favourite variants.

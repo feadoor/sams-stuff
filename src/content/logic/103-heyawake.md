@@ -1,0 +1,16 @@
+---
+number: 103
+genre: "Heyawake"
+baseGenres: [Heyawake]
+tags: [Classic]
+published: 2021-12-01T13:15:00.008-08:00
+difficulty: 6
+image: /grids/103.png
+solvers:
+  - name: "Penpa"
+    url: "https://swaroopg92.github.io/penpa-edit/?m=solve&p=7VZNb+M2EL37Vwg6cwOJoj5vabppD9m0W6dYLAwjUGwlUSOJqSRvNgqyv33fUBzbil0URdFbYZueeSJnHocz4nR/bvK2EL6kbxgKT/j4xH5ofkE8/jz7uSr7qsicn4vn/Cl/KMTppr/XbebM89o5yx8fq6LOm3cXz03RCTG/z9eF0+m6cFZFVXUQnf4+750G/0/a6ej52j4DCUe3sHanm7yqnp18/Ue+KpreyZs1lhVOC9tlUzZ3zqaZLL3Vbe3oZrr+3Uo3TbHqMQum8xPnclPfFC3UtrgrddM59abrHczqYdU4KJt1ucrNilpv4FnfTjieOKcNfN+0+qFoHOy7HGh1Bb/Ol6LtsbhyqpKI3L7lWOfP2Db8tbqDprFbhKIxtG90tcbQrov2RPxyfi5u86orZgsb9OVs4fqucCV+vrv8Nsy/LVxX+MvZy/Bb9jJcZ4vlqxh+34nJTpxnLxgvsxc3UG62ICO+MSPcICYg3gHKJyDaAVFEAHwzkCYEhDvA9wJC0n3EzPH2kEgSkuwjZo7aQ2IzJ2AEnH3D/LMZz80ozXiFjYkhMOOPZvTMGJrxwsx5j/3KOBAyxqYlTEKAErISQsHeRiWCglCMSgwF5EYlgZKykgqZeFZJPCiI1qj4UEB/VCQUxGRUwCBhBgkYJMwgQVl51gAEEfiWAQQRBNYABBEoywCCCCJrAIIImAEEEaRsII2F8q0BCEJJawCCUMoagCBUZA1AEIpjoBCQPQXTOFQKQQTACkxzeFUsobDTmKzZgKjYg7L1AwaxDaKKEjBgbhFYU1aMChhEzAA7BcCsYYBjoBAdALxTGOC4KUQUAEcHBraxBgMAVgkRXmYQBAh8yIHHAIDPB7GW29OGAW+bSHTAbICmeZYoBChbAzBNZWHWpHJPoeRLbagMg8A+gQBlyw1OlY1bINWe4mGatKcAFE94pwpbUGxawanizSnKqm1aIpVTroUUrH1eg/sgkExHwg+vgQCFg4hEChRvW8GA4m0r7EexAUUGtqmMJxHTiUCHywwCUplNpzg5n3PHpzPlrAK3bZKbzYXsJ4QfTksIsMahSpGJfD4QoHCK4XwUHwkEKJxVHvLN54T1YWBLh1LMYzoe6NCbcFSQlh4XhoeS4XSBsM8ATiWvkVjDpw1BqJDX4Ere1Q/FQDJrCQN8phCwhg2EVGbGAN6Fn8wb8cyMyoyReVPGdEHMZotAmRv/8BP+j9OHrt/5pr1FM+LiynU7XV13Vs/6dlMIAzWmvXAzc3ePUKX1I7UDE7C8a3D5H31EYLG+OzZ/7A4mD57Q5UyAsZObQKuyXVVTqG/LiZ63rX6aIHXe30+Am7xH19fdl49TS2jOpgT6fEoxf8jfeKt3e36duV9d81vgzoyEn1BDk2bDRzH8NLYd3PKI4SM6mg/ZcEkNzdj80FVvJkmI761I8CczgdAz27x4kC+tDPEzxDEw1xcj8mu2GK6ES45+MKtJdGv9BVxHIqSvdH2D3SzcvXiMT7rNWj9suFei5uV05Ds/wjfY8SVxpEvSEbq0i/+Ybrp8HU/C+0ft5L9v0P721fTVFptud/W2l0qAj9Qc0KO1ZfGD8gJ+UEjk8LCWgB4pJ6BvKwrQYVEBPKgrYH9RWmT1bXURq7cFRq4Oaoxc7ZfZYjn7Dg==&a=VY/NDcUwCMZ26bmHQv7ILFH3X6PPvj2pshCfA/ScK57nun/scsKwjiU3zAZbSJ1WsJsO+0NnDDitp+ZKqV/uKueX6aafDxPSGzJwMniVwbQMncRpKO7uaB2rI3mDJ0yCJUgXL4qq8Iq/2si7Xe99/r73Aw=="
+  - name: "puzz.link"
+    url: "https://puzz.link/p?heyawake/12/12/4824120h022110gg8824120h08g0070000fvs0000001vvg00000002761590843"
+---
+
+Another day, another Heyawake with a restrictive theme. I wanted to construct a puzzle with clues 0 to N for some value of N. This one seemed to be coming together nicely but the final resolution ended up being particularly nasty. On a different day I might have reworked the puzzle to make the ending work out more smoothly, but perhaps you'll enjoy this one anyway.

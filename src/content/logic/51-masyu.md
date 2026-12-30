@@ -1,0 +1,16 @@
+---
+number: 51
+genre: "Masyu"
+baseGenres: [Masyu]
+tags: [Classic]
+published: 2021-03-23T03:07:00.003-07:00
+difficulty: 2
+image: /grids/51.png
+solvers:
+  - name: "Penpa"
+    url: "https://swaroopg92.github.io/penpa-edit/?m=solve&p=1VXLbts6EN37KwiumUC0LT+0S/PoJklvGxdBIBgBbTO2EEl0SSpOZCTfnuFIrSOJ3fSii0LWaHQ4nDkiecbmRyG0ZDxwvzBk8IRrFIR49ycjvIP6miU2lRG5EualYCeF3SgdkRuRkVOx3aYyE/nR5UsuDWNnWuyIICbJ16kkucqPktxKbeTSAkRSpbbEbrQq1ht4SrKUudXSEPVAjMrce5oaGBGWbIUxMPIzWj5J/UKWiV6m8pjMYC4mywpjiS10TlROFqlYPtYxhoh8RawWTzIlBp7JegORjdquFkyTCbxqIL2SjogbcxnbVdaqm2e3SSxk+ljRcUlyAl+QSgHTVP4rq6/iMftyccEeRGpkL64XfN6LaZ8yvDmdv9GlyhYJfYtpmuTyGVA67+3Lb9G+vI/i+Ssrvx/cycG9ifZgr9FytHfRng5DGsWc0Yr1/SVlfM7ocOxFpz405D50FADa76BDX+zYy2HsqnUyTCa+2Km32tRbjQdewjzwsuCBdyk4H/kq8r6XCB/4Sw5cyW700M976Ep6YO+K8NAxacGw5xe48320MzgYrBygPUMboA3RXmLMOdpbtKdoh2hHGDN2R6vXiwdVy2he4b+HgdZAS9So9N4U+kEsJY1QjQyxvMgWUjcg1xGcDmlkdVFjyTpXWvpGHCZX62bWKnyh9KqVeyfStAFUjboBVdvbgKxOGu9Ca7VrIJmwmwawEBaautkk22YmaMhNAlY0KYpH0aqW4Scj8NqjzxRvOOT9EeMT16imUXnCys9Ro6ux8it0qquovHONKqZ4iOEIxjDI+uCeH9xbHHfeaQXyAPzr2gf3DtyGGsr/oricuUbJyk8427k0U09AFafhe9VYAfiwHNWIKVbqsahjUUcnSLee4uE8OHB2bsXZeR7O7lP+N+fDn0GL7nT+Wm1E8Mf/En+pbzzXUlPaqzaAPYID9KCsLt5RF+AdHbmCXSkB6lEToG1BAdTVFIAdWQH2G2W5rG1xOVZtfblSHYm5Uh9VFs977w==&a=RZNRrsMgDATv0u98hEIgnKV697/Gm60nqlRpV84ythH9fP6Oz6ud59HOdrTXUb4NPbXzre/Ul57v5/Xz7dZTO6ee7FtmeM18tJmJdvp9Pfn+5OG1rUffZqLd2cLuMsMY1sMYT53acLZku32j3V2il33DuMyHMcxHh/nofPJkp/czmPNyzvjJfcWn9vDDvtwrOs1HH2Z4nmV8N8S5B4XQ4+bhDjg7U7AXq3gLOHei4EaI+yCSwdoX2KzbBDaLAsLJEedGVuUY3nvArTpBYVU3sKu6gV3VDewqHoi7ahy8rc1jVw8OeoL4XTXkri2RXd2C8KmGkdeKBbIriez6HPGRblJ5p2V37YJ8mfwzfr+/fw=="
+  - name: "puzz.link"
+    url: "https://puzz.link/p?mashu/10/10/00013a06100960b0993920i03203a30000"
+---
+
+There are two basic Masyu deductions that you can make using only a single pearl. This fairly easy puzzle contains neither of them.

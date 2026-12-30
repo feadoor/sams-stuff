@@ -1,0 +1,16 @@
+---
+number: 143
+genre: "Statue Park"
+baseGenres: [Statue Park]
+tags: [Classic]
+published: 2024-07-04T06:23:00.000-07:00
+difficulty: 3
+image: /grids/143.png
+solvers:
+  - name: "Penpa"
+    url: "https://swaroopg92.github.io/penpa-edit/#m=solve&p=xZZRb6M4EIDf8ysspH1zGxvihPBy6vW299Lb6216WlUoqkziNFwA58Bsdqm6v33Hhl5CmEqnk1YXwjB8jMfjsQdc/V3LUlE+oTygQlBGORyhL+hsBjp7Fa/HfWoyFZGFkaZW5E6WO3pVm60ugcmcXMv9PlO5LC5uvxaqoltj9lU0Hu/rprnM0mI33v9UubZ7aDrmzP4T+Zdm8JvCmaWMCbgmc8a4hXyzydLxeE3vMrlSRMnVllRbuVdkU+qcmK0iT+lnVZBEFjuSFka3rEzXpLK6NKSA60G3zSp7KRWRBVHrJ3tdE5llpC7qSq3JSmVZRTa6zIkkVVo8ZYqsdFGolYGn0FBeko8aRgCPXNtSbTJ4aG87/2llHeqDWl+Sa+fukJotSSD+HVml5SoDo7yuDEkUcZ0mX21ntvU7/9p5bcNw7Q7b1EAMp+0KjbW9pL/f3NCNzCo1ihkVNKDBchR73KOeDyf3lt+axbfY8yhfjp6bj9Fz8xjFyxfa/HlUw6O6iJ5BfnCSO/kQPXsT5kUxp14b0ePCeqPexAfqD2iA2gqUTlEPIWo7x2yFtR3QkGMU1haOrfWgP87sQIbWPm4d4L7xsXCBWwvc9wxNP5+jmfaZnRYEo8PxGToxPkNnxmdoun1m52bohKPT4AfdTLbvoX/w63I6xxMcz1D8uh7O8LSL5Bx3OTnHNicI7nLSx8JHAxQ+6kT4aNzCR3MiAjQnIsC7DPAu8cQKV6gIxkfpFvIQuxWLYNR3GLyB0eGEARpJiC+fcIJGEgo0J6FAp4FzgYYCHHUDHA2G8ymac85nb3E0M8Df6HeG5gY4Ok2ch90LZ8CRfuGlf+Ne/b6T9/BloE3g5C9OMieFk7fO5r2Tn5y8dnLi5NTZzOy3ZTSKJ3af0Tv+PxDC9cLJf6NeBFN38+Y5dw3wv/0gL+pyA3sZDz7CXqWzx6q7j0xZK0g/oKLOE1V6kfuatyjTeg87KDA7gelToUuFPrLQ7nAQ+0SX6zPvB9iy9EC7CHqofXX3kCnT3r0sS33okVyabQ8k0sAWstqm+74nVZh+AEb2Q5Q7edZbfhzzy8j74rkzDmCaYOPz3Myj5oo2v0a9LRBt/oAdzm9R82A3OO1myK5cZ+SD+v6ofnLPrXbdQs5A/9DpoD6A2vugNXdR3NxTz/bzs2ttVS/XnyHQNg57v9J5AkOJvZNktE+qeq13dWfryu+qDXeBhBscw7VqG67VkHDtKE7Cvf0B4c6XL+00sP+8u/xBr5svXaXp8lhsJ+sIMFJwQNHC6vigtoAPqsh2OCwkoEgtAT0vJ0DDigI4KCpgb9SV9XpeWjaq8+qyXQ0KzHZ1WmPxcvQd&a=VY7BDcQwCAR78TsPwIDtWqz030Zu9neSNUIw2c29w83G8+OEvuDUZjrMA0ubClFmpVhwad6ad4v66uCHksNwwriG0RK2oZMcTleiJ0YiqLmQGqdRmpSmqFEW8sLbXPUHB+VoOuN97t97Pw=="
+  - name: "puzz.link"
+    url: "https://puzz.link/p?statuepark/10/10/bajo00006000li005000b900100001ffli//d"
+---
+
+This is another puzzle that was unused for a GAPP crossover event. I think it's a nice introductory Statue Park that shows off all of the rules. And anti-symmetry is always nice to achieve!

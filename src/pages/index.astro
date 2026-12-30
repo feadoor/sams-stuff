@@ -1,0 +1,126 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '../Layout.astro';
+import Rating from '../Rating.astro';
+import { describePost } from '../logic';
+
+const posts = (await getCollection('logic', ({data}) => !data.draft))
+  .sort((a,b) => +b.data.published - +a.data.published)
+  .map(({id,data}) => ({id, ...describePost(data), baseGenres: data.baseGenres, tags: data.tags, difficulty: data.difficulty}));
+const genres = [...new Set(posts.flatMap(post => post.baseGenres))].sort();
+const tags = [...new Set(posts.flatMap(post => post.tags))].sort();
+---
+<Layout title="Logic puzzles">
+  <h1 class="intro">Logic puzzles</h1>
+  <div class="tools" hidden>
+    <label><select name="genre" aria-label="Genre">
+      <option value="">All genres</option>
+      {genres.map(g => <option>{g}</option>)}
+    </select></label>
+    <label><select name="tag" aria-label="Tag">
+      <option value="">All tags</option>
+      {tags.map(tag => <option>{tag}</option>)}
+    </select></label>
+    <label><select name="difficulty" aria-label="Difficulty">
+      <option value="">All difficulties</option>
+      <option value="1">Easy (1–3)</option>
+      <option value="4">Medium (4–6)</option>
+      <option value="7">Hard (7–10)</option>
+    </select></label>
+    <label class="sort"><select name="sort" aria-label="Sort puzzles">
+      <option value="new">Newest first</option>
+      <option value="old">Oldest first</option>
+      <option value="easy">Easiest first</option>
+      <option value="hard">Hardest first</option>
+    </select></label>
+  </div>
+  <div id="catalogue">
+    {posts.map(({id,title,numbers,puzzles,baseGenres,tags,difficulty},i) =>
+      <a class="card" href={`/logic/${id}/`}
+        data-filters={JSON.stringify({baseGenres, tags, levels: difficulty === undefined ? puzzles.map(p => p.difficulty ?? null) : [difficulty]})}>
+        <div class:list={['preview', {tall: puzzles[0].tall}]}>
+          <span class="number">{numbers}</span>
+          <img src={puzzles[0].image} alt="" loading={i < 6 ? 'eager' : 'lazy'} decoding="async" />
+        </div>
+        <div class="caption">
+          <h2>{title}</h2>
+          <div class="card-meta">
+            {puzzles.length > 1 && <span class="rating">{puzzles.length} puzzles</span>}
+            {(puzzles.length === 1 || difficulty !== undefined) && <Rating value={difficulty}/>}
+          </div>
+          <span class="arrow" aria-hidden="true">→</span>
+        </div>
+      </a>
+    )}
+  </div>
+  <p id="empty" role="status" hidden>No puzzles match these filters. <button>Clear filters</button></p>
+</Layout>
+<script>
+  const tools = document.querySelector<HTMLElement>('.tools')!;
+  const controls = tools.querySelectorAll('select');
+  const [genre,tag,level,order] = controls;
+  const catalogue = document.getElementById('catalogue')!;
+  type Filters = { baseGenres: string[]; tags: string[]; levels: (number | '?' | null)[] };
+  const cards = Array.from(catalogue.querySelectorAll<HTMLAnchorElement>('.card'), (card, index) => ({
+    card, index, filters: JSON.parse(card.dataset.filters!) as Filters,
+  }));
+  const empty = document.getElementById('empty')!;
+
+  function restore() {
+    const params = new URLSearchParams(location.search);
+    for (const control of controls) {
+      control.value = params.get(control.name) ?? '';
+      if (control.selectedIndex < 0) control.selectedIndex = 0;
+    }
+    update();
+  }
+
+  function update() {
+    const url = new URL(location.href);
+    const filtersQuery = new URLSearchParams();
+    for (const control of controls) {
+      if (control.selectedIndex > 0) {
+        filtersQuery.set(control.name, control.value);
+        url.searchParams.set(control.name, control.value);
+      } else {
+        url.searchParams.delete(control.name);
+      }
+    }
+    if (url.href !== location.href) history.replaceState(history.state, '', url);
+    const search = filtersQuery.toString();
+    const min = Number(level.value);
+    const hardest = order.value === 'hard';
+    const results = cards.map(({card,index,filters}) => {
+      card.search = search;
+      const matches = filters.levels.filter(difficulty => {
+        if (!level.value || difficulty === '?') return true;
+        return difficulty !== null && difficulty >= min && difficulty <= (min === 7 ? 10 : min + 2);
+      });
+      card.hidden = matches.length === 0
+        || (!!genre.value && !filters.baseGenres.includes(genre.value))
+        || (!!tag.value && !filters.tags.includes(tag.value));
+      const rank = Math.min(...matches.map(difficulty =>
+        typeof difficulty !== 'number' ? Infinity : hardest ? -difficulty : difficulty
+      ));
+      return {card, index, rank};
+    });
+    results.sort((a,b) => {
+      if (order.value === 'old') return b.index - a.index;
+      if (order.value === 'new') return a.index - b.index;
+      return a.rank - b.rank || a.index - b.index;
+    });
+    catalogue.replaceChildren(...results.map(result => result.card));
+    empty.hidden = results.some(result => !result.card.hidden);
+  }
+  empty.querySelector('button')!.onclick = () => {
+    genre.value = tag.value = level.value = '';
+    update();
+    genre.focus();
+  };
+  tools.onchange = update;
+  restore();
+  tools.hidden = false;
+  window.addEventListener('pageshow', event => {
+    if (event.persisted) restore();
+  });
+</script>

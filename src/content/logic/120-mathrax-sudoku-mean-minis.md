@@ -1,0 +1,14 @@
+---
+number: 120
+genre: "Mathrax Sudoku (Mean Minis)"
+baseGenres: [Sudoku]
+tags: [Variant]
+published: 2022-04-01T01:13:00.006-07:00
+difficulty: 4
+image: /grids/120.png
+solvers:
+  - name: "Penpa"
+    url: "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVVRb+I4F33nV1iW5mnTqgmEtnlZdTvd1UptZ3bbT6MRQpVJDERNYsZxSqHq/PY59yZAAnxa7UgriLk5sY/PvfG5lFVinitviE8Yemeej0//IuTLHwz4Oms+j6nLdCTulJtb9SrutCrEXVqkpXdVubmxkXhQubhWi0Wmc1Wc3K4KXXre50zFWihRVPlEWzG1Jhe+cEZcirTAj1bxXOh84VYi1lkmSiPcXDmhX7RdbVYxAmatbIlluNdiZtOkjdULrFl+CK5FbLIqL4QqEjExWXJiKpelhU6E1bPUYPKril22EqaI9al4BB0jotROmGmzbUkyJ1pUJRbmVenoJtFO25y5JisWUpoMW59+CD7iCyqLdHGVJtciTm2c6VLkyj5jxTJ1810tSB2KaBbaKgdVp+LKmgpgWaEmqllM6UwM1i1UCklQl6RqZgqVkf7FwpSpw0aoHbYhkbEpnEJBtklQ8awuq8xtatcIKOdmWYjlXNfoVohIS6pslurkVPw53Yk0WLPKUVGaYfWC3i3XQYlvlS55LaVKmsF4jDbLzBJr6som6XSKehVOTEFNk93S7BLdZKDqstDzuiZNsa8KIW+kwFL5CT94381z5JmksXKofH10cLCmprJEyq+sskyZFjNomKWO9sAZeIFksJkkoQxQs4WOXfqis9Wp9+nem6qs1L1R44hxbyR96ckAly/H32XtJvmd4ctx7239d/S2fopG43dv/b9d+BC9YbyP3qQfBDIayfNfJIwnQzkGUz8kyP+1DQ0JGp60oMGAoJsWEjJVvz0p7BN00aYaMpXf3+4IJT7r+brVgwd1GZ8epBdsNR2BiewQZm2HMAs8ApPIQ5iF7sFQ+TtrDXh8RDm9dZ/Hjzye8RjyeMtzbigrH50sgKgAvAHifhP3ucPVMXW7sIlDxMMmHiI+38xHf+wjC44DxJDOcb/LSeXiGF2UasTxEPF5ww8eqgbH4KEScAyetoaw4UFv9sOGJwRPSDxI7guneM3jgMchp37O48XmxL33eqMA22w/oPvZGIceB1ui5z3BRFP4X0ZsC4+x2rEycrZqkMwYNJKiOy2dFcbqo48I1Mns2PyJsQmRtx4s4ewOUH6r4OQOVJ+gDuRs2rlXaAfLDpLjb64DTJTD/185TxddJjSvrgCnuhLVs9rbjf49GuC9J18lX6PAC4begLrGZbS+8tZ/kE937cVb/4X3eRet76mBjCT8y4ecJ8ExOOnb8As/p+i6Bv0zxPeIw3rZV4Qdv60/R6P1oydpn994NYUyNy9QWuug+9jkE+Qykq1q1E+a3tdsR069YrmbB0dE93eiKaxFU7QvusmqJfr2PxB9SUahN3H2z4273TR/rin9G/e+NoYz9qjnAG9s10WP+qvBDywG/MBMtOGhn4AesRTQfVcBOjQWwANvAfs/9iLWfYeRqn2T0VYHPqOt2lYbjXs/AA==&a=RZCxDcQwDAN3ca3mRYnCzxJk/zUSn4sAAYizeCxyXXd838qM34qVCu2omB0d/x2O2jHhN5SQdKioqBFkdA1jlVDpUCFUo5cRatA7odahotKN0EbvYczJo0XFxc19bkb3MDYJjQ4VlWmEMSsz78r+AfcD"
+---
+
+This puzzle was created for a speed-setting event on the Cracking the Cryptic Discord server. I immediately had the idea for how to determine the set of numbers to be used and, unbelievably, the construction of the actual puzzle didn't require any backtracking at all, with the first placement of clues I settled on producing a puzzle that could be disambiguated with only two additional clues in an elegant way. All in all, the whole puzzle took about 10 minutes to write, which is miraculous.

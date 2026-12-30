@@ -1,0 +1,27 @@
+---
+import './style.css';
+import glider from './glider.svg?url';
+interface Props { title: string }
+const siteName = "Sam's Stuff";
+const links = [['/', 'Logic puzzles']];
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/svg+xml" sizes="any" href={glider} />
+  <title>{Astro.props.title} · {siteName}</title>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="/"><img src={glider} width="33" height="33" alt=""/>{siteName}</a>
+      <nav>
+        {links.map(([path, label]) => <a href={path} aria-current={(Astro.url.pathname === path || (path === '/' && Astro.url.pathname.startsWith('/logic/'))) ? 'page' : undefined}>{label}</a>)}
+      </nav>
+    </div>
+  </header>
+  <main class="wrap"><slot /></main>
+</body>
+</html>

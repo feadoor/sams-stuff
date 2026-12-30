@@ -1,0 +1,93 @@
+---
+import { getCollection, render, type CollectionEntry } from 'astro:content';
+import Layout from '../../Layout.astro';
+import Rating from '../../Rating.astro';
+import { genres } from '../../genres';
+import { describePost } from '../../logic';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('logic', ({data}) => !data.draft);
+  return posts.map(entry => ({params: {id: entry.id}, props: {entry}}));
+}
+
+interface Props { entry: CollectionEntry<'logic'> }
+const {entry} = Astro.props;
+const {data} = entry;
+const {title, numbers, puzzles} = describePost(data);
+const collection = 'puzzles' in data;
+const SectionTitle = collection ? 'h3' : 'h2';
+const {Content} = await render(entry);
+const paragraphs = (text: string) => text.trim().split(/\r?\n(?:[ \t]*\r?\n)+/).filter(Boolean);
+---
+<Layout title={`${numbers} · ${title}`}>
+  <a class="back" href="/">← All logic puzzles</a>
+  {collection && (
+    <section class="collection post-intro">
+      <span class="number">{numbers}</span>
+      <div class="puzzle-heading">
+        <h1>{title}</h1>
+        {data.difficulty !== undefined && <Rating value={data.difficulty}/>}
+      </div>
+      <Content/>
+      <h2>Shared rules</h2>
+      {paragraphs(data.sharedRules).map(rule => <p>{rule}</p>)}
+    </section>
+  )}
+  {puzzles.map((p,i) => (
+    <article id={`puzzle-${p.number}`}>
+      {collection ? (
+        <div class="puzzle-heading">
+          <h2>#{p.number} · {p.part ?? p.genre}</h2>
+          {p.difficulty !== undefined && <Rating value={p.difficulty}/>}
+        </div>
+      ) : (
+        <div class="post-intro">
+          <span class="number">{numbers}</span>
+          <div class="puzzle-heading">
+            <h1>{title}</h1>
+            <Rating value={p.difficulty}/>
+          </div>
+          <Content/>
+        </div>
+      )}
+      <a class:list={['full', {tall: p.tall}]} href={p.image}>
+        <img src={p.image} loading={i ? 'lazy' : 'eager'} alt={`Open full-size ${p.genre} puzzle #${p.number}`} />
+      </a>
+      <div class="puzzle-details">
+        <section>
+          <SectionTitle>Play online</SectionTitle>
+          <div class="solvers">
+            {p.solvers.map(s => (
+              <a href={s.url} target="_blank" rel="noopener noreferrer">
+                {s.name} <span aria-hidden="true">↗</span>
+                <span class="sr"> (opens in a new tab)</span>
+              </a>
+            ))}
+          </div>
+        </section>
+        {(!collection || p.rules) && (
+          <section>
+            <SectionTitle>{collection ? 'Additional rules' : 'Rules'}</SectionTitle>
+            {paragraphs(p.rules ?? genres[p.genre]).map(rule => {
+              const label = rule.match(/^\*\*([^*]+)\*\*/);
+              return label
+                ? <p><strong>{label[1]}</strong>{rule.slice(label[0].length)}</p>
+                : <p>{rule}</p>;
+            })}
+          </section>
+        )}
+      </div>
+    </article>
+  ))}
+</Layout>
+<script>
+  const params = new URLSearchParams(location.search);
+  const catalogue = new URL('/', location.origin);
+  for (const key of ['genre', 'tag', 'difficulty', 'sort']) {
+    const value = params.get(key);
+    if (value) catalogue.searchParams.set(key, value);
+  }
+  for (const link of document.querySelectorAll<HTMLAnchorElement>('.back, nav a[href="/"]')) {
+    link.href = catalogue.href;
+  }
+</script>

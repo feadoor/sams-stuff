@@ -1,0 +1,14 @@
+---
+number: 58
+genre: "Sandwich Sudoku"
+baseGenres: [Sudoku]
+tags: [Variant]
+published: 2021-03-24T02:59:00.006-07:00
+difficulty: 7
+image: /grids/58.png
+solvers:
+  - name: "Penpa"
+    url: "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVVdb+O2En33ryAI9I270IdlWXpL001f0nTbpFgsjCCgZSYRVhJdStokDrK/fc8MlVqKfVEUxQUKW+TxEYdzZsgZt/3GfulVGNA3SRRmfBZBwk+0XPATMB+oq7KrTC4udbN5KIt7cemtT/ru3jria3Gqt9vK1Lp5d/7UmFapj5UujNCi6eu1ceLW2VqEorMiE2WDyWhsZOpt9yQKU1WitaK7150wX417Es4+/BCdisJWfd0QgmuxttXmne27qmzMRjhzV9oGS5pOl007GA7uzKMuuupJ2KYw78Vp1ZtWwLItNwZujLhz5QY6NmWhO8+0fS3sLUO/Ryu2FMJGtJ0rebO16R6MaXhNyIoIUTwMCuucabcWuzZ3FIGwbojgvfr17Ezd6qo1sxVlFM/1bCVDqWSEJ5TX36Q/E/ltJWOpsuvZ8+73/Hl3k6+uX9Tujz1c7uFl/ozxIn+WcSxz7AfLkLdTMp4TEwUjZsFMNmJStoKEVyaNiIlHVqm3GhFLXrInlrwiGREZb7snMlY33xNhyOrCkVEYspjliInCNxuHEfsOFyMqZsXpmOG9/1qDDIWcp888nvEY8XiFNKpdzONPPAY8Jjye85oPyG4UZSqaI4gI5zWPVZRAK+EkVVEKlYTTEEWTeLxEEWXIAuEsUzEOhjBmFUfeFrOK594Ws4qTwTaO4AspZV8oxEXg8SKAL4TGvubwhVywr6WKAySB9gki+PK2mFWMg2QcB/DlbTHD12C7WGL/QecCMaaDr5R8jeKia8EY2tIhDynyMNaTDvpTxE6XhjH0p0O86DRxOMQbIl5cO49J8yg/dDUYQycuiMfJNC66K4yRw9DHghmYYsGhfeKjO+VxzuOCjzSlupnNVvOEG974s/hvMdQeLnt3ixaEBuE7rriwrtaVRG+Qra1u2uF9zp1FMeebl8w71w9MZe2WWuZkWXnXWGeOviLSbO6OrV9bt6HNRy8edFVNiPbPXrupcVG6oppS6KmT39qhYU6YWnf3E2KtO/wNtffldrqTabqpgE5PJeov+o23eh/zy0w+Sn5WuNs4hiV13izfnajdz76LvbZotfsNrfeX/LVTU/9dSbQZ7hW8NAL8sIef+D2h06EhBsAXAwb8DOizc3PumY/5anelJHn7ka0Jytp+hWCvhn4Xtl4jpJUcJcW/GbS9usDNPzkqOt6LJjiIJuhFEzoimmL5f4rmv74XfyjBP/oL/Pdt/m/7xuNQd9YdLT3Qr9U3ZY+W2cAfVBr4g5oih4dlBfZIZYF9W1ygDusL5EGJgfsfVUa7vi00UvW21sjVQbmRq3HFra5n3wE=&a=RZJbqgQxCET3Mt9+xPiKaxlm/9u4agkXBoqW8pz0pL/fH/3/PnyY4kOVl2RS6E4q6aQRTzrZZFBOPvLJpNfJhj475vzQ4wT3HnjuBe+u5ya4crAvjL4I9sXQE4dHAvu6+6qYq6Gvjn0N8PRtP+G3A58xzmmxuT3bnm/PGXy/8LmA7/v/OLyl71rZ5ylmed2rLnNvrNjAM+DK2lHSHpazK6VsZhkbVsJGl6+Z7sN0vGXIDENnGLiKwJsFLuidWX88sIdbfG+e8kwzeewJbeocKa2Y/bH8/gA="
+---
+
+There is a tendency to construct Sandwich Sudoku with all, or most, sandwich clues given. I prefer my sandwiches a bit more minimalistic. They're a real challenge to construct with so few clues, and I was quite happy to get this one to work with so many unclued rows and columns.

@@ -1,0 +1,14 @@
+---
+number: 5
+genre: "Classic Sudoku"
+baseGenres: [Sudoku]
+tags: [Classic]
+published: 2021-03-22T07:47:00.006-07:00
+difficulty: 8
+image: /grids/5.png
+solvers:
+  - name: "Penpa"
+    url: "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVVRb9s2EH73ryAI7I0dRMqiJb1lbreXLOiWDEUhGAEjM4lQScwkuU0cpL+9dyempmQPfRgGDLKo8yfy+z6SumO/27pPO5HBlSQiEhKuJInoTpf4i/x1VQ21zdm6Nn1flexyHHi2G+5dl7NL07C1eXiobWPaN+dPre2FeF+b0jLD2l1zYzt227mGSTY4lrGqhYc15T2zzcPwxEpb16x3bLg3A7OfbffEOvflJ7Vmpat3TYuRabfsxtXbN2431FVrt6yzd5VroUs7mKrt/UAvZx9NOdRPzLWl/VkocWvq3i4KP5/NouCSC67glnzzlY8rwb8SnG0Wz/s/8+f9dV5sXsT+r0N4mT9De5E/c5XxvEACSRSCxwkC8QFYSgSWAUBDVgcg0QiA4ndgNSNN0hmpjmakmkgDYEU9AtIV+UgCIJ6RpmrWI6UeOgCWM5V0bl1GZDXwLiOyFtBKOfcmJUkHSlIejVKklQVITP7SAFkS8/dRsEmStuojtb9Sq6i9gp0U+5jat9RG1CbUnlOfd7DBMtVCZmBGAWOWCYVWIYanUAo2G2OVCBXDxDGOU6ESWGuMEymUhjXDWC+FWsHGYrxaCZWBVYyzSMQRTAT5U+CPPH8E/NLzS+BXnl8BP35TGC+BP/H8CfBrz6+BP/X8aQRaIz88QQuWkXjQv8dVDLHnUcATzguXnWINsedXwB/6wSygGPzHXjcG3dj71LgOfl4adLXX1aAbro/2uhp0tdfVoBvOS3tdDbr41VMMuvjBK9i0D7R1a2qX1Gra0hWm7mJRgF8scOGV/L8QLEuXu+4WCicUprHIsgvXNaY+/F/bdugshxrFe1df975/ThVOEDbWQJ4P3c4jtXMPWDUn3aq71nX25CsE7fbuVP8b122RPHjxxdT1BOj/3hnwGEJl1ZX1FBq6avLfdFD1J0hjhvsJcGMGOIj6++phygRrMjUwmKlF88nM1JrDnF8W/JHTXeA3KuQST4As35+J/W9jwXo9KsT+DzgNfs9fTww8EgoOZYdqB3VVEL47hB/oPUZrX/siiC98DOFHCMfVuT4fkfd5sb8SHNV+odEY8sZ9BsOjG/xfuuYGplTwYFHGN97bqwRkwtlJ08nBdHwwjeFoGqMTpnEu/7HpbPPiN4U2iP/4QP73Ff+HJeTRp5zrTmYdwK+JN0VPZpjHj5IM8KN0QsHjjAL0RFIBOs8rgI5TC8Cj7ALsHxIMWec5hq7maYZSR5mGUmGyFZtv&a=RZHdqcUwDIN3Oc9+iH9jz1K6/xpNZF8uFATWJ6mlz/PS//Pjtch+dJRJoEEF3X1npg1VSqiRXpVFDB1fZO7DiVFAvXtl+nQ4HV+99zSa0z8uu1cLO5LAdYFWBnS6LqNKfsWwfIpuwARHU8xZe+ZosUE2yiyx7I24o9MLXjBaQpCLDS8S3hbkdn/IdsRz4ZiM2Zxj57JzpVivzlUjFUCqX6kS8aqzfn/U+wE="
+---
+
+This puzzle was created to showcase a particular deduction, although developments in Sudoku theory mean that there is a more modern viewpoint through which this puzzle can be understood.

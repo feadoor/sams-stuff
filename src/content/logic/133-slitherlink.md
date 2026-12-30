@@ -1,0 +1,16 @@
+---
+number: 133
+genre: "Slitherlink"
+baseGenres: [Slitherlink]
+tags: [Classic]
+published: 2024-06-28T05:53:00.000-07:00
+difficulty: 2
+image: /grids/133.png
+solvers:
+  - name: "Penpa"
+    url: "https://swaroopg92.github.io/penpa-edit/#m=solve&p=1VZfb+M2DH/PpxD07LtKdpwmfhm6rL2XrvtzHQ6FERSyoyZebcuT5V3PRe+zHykbkOVkGIYBAwbHDPkjRVKyf0zaPzqhZcAZfuI4gG+4Viy2d7he2ZuN131hSpmQj2VhjlKXRf0cXHXmqDRgoiJb0TSlrET97vZLLdvgaEzTJhcXTdf37zH6ovmuHdZecIafA8uOoYgu2SrKinCvWcZzHoZ7BpdmeRGu+TrKbFCwVXUtc0NaVUnSiEK3RD0RpaH+QdWiLL8Qsf9d5LI2ZK9MS4wiT0pXRJC2qA+lJLWq3xW1kbqFPACRUqnmPdmWnWxJUe+LXBhJoD1Sd1UmNeaX+wM4205r1UEELEJ/DktAEYbA6UEz2mAsemzK4Kebm+BJlK1cpOPZ7RYpjWhAOdwh3X2luaqygn5NKVZ4AZTuFq/9r8lr/5iku7eg/82pa6d+TF5B3iWvNOI0gewcc+4CGoVg4sMbzUswQ2euveBlDGbkzJUXvJwFb7zMMdZ1a2O/7gpNl2oVecFrLOQyr7FJt3bDfBMLuVSbpe/FLTgvZ7h4avttcobLXWnO/CPgzN80Z7jrid+e78Qf4c4m9ZZzG+tN1tszdu3zJe596p/Vi/3D4DHGT+rH2O/Eb096Un813S+8Mty+OA9W3lgZWnkP71XQR1b+YCWzMrby1sZcW/nJyq2VSytXNuYS38zFIo2G4eFf8f8PQ6peAynJHUwPUQI1t6pqVFsYiRylrSofYSA8waihiWV5YLFhaHgQTgMYfH5ccaiVlmddCOI8oInRnReeKb2fJf8MM88DhmHuQXmh89KHjC48W8Bo++whlTBHD8iEgcHfHovGzwSj1m/ACL9F8Sxm1Sq35bcFfaH2tu99hPNvk/RXQf8h8YZl0P8CA/DHZJyZOARTSuFB4fuZYlQI6rVTP1k/atsB5Az0u1EH9QHU4Wgebwfk5yTt73EIB/33djWqtFJ/Qrd2mbWHBgCYnMjgabu9eu7GWI6Eu/qbniPXM6pDz6id6Rm38q97dj80s3Y3u7fhWbB/9Av0HwyVl5FuSp9lHMBnSAfoWXKN+MAvHz+hEhY8ZROgZwgF6JxTAJ3SCsATZgH2F+TCrHN+YVdzimGpE5ZhqSnRUjr+78J/YXS3+AY=&a=RZNRbgQhDEPv0u/5gBgGOEu1979GneVBpZViRcmLB3l/fz9P/n6i9ifq+9SfZ+tY6Nf9gR7WEz2fUGwdOc9uarHrXrSC9m6wm7pVtDnnlnkhoeUZ7poXnb55d7d5vp2+dceDe9HZbc0z/V93PLgXnbstfZ556xfPvhm9oXMXjuu95Tsx8GN2DN7E7Bh4My9eZlzjZcY1BpzhmcNJPblrXswzYz/j9O1n8i1mxMLzzHnupl7suheLbzQ7Frtmxzz98ajgwWwVfJodi76rCu+w/A6Hb63Ce/rO4auUy/zquv0nW2X7zCoyptIu/6vJW7IVzNfkwEwdMN1T3Z6zikzmTTnTW9snOc8q7XfL+/eW70j4MVs6fe8eZmpyLmdYZPirncWt7Zl85h0Jz64ik3nn8s0T/5esIudZRfaSLbKXbJFzOduXmZqc596d9+zu7z99/j5/"
+  - name: "puzz.link"
+    url: "https://puzz.link/p?slither/10/10/g0bh2a37063bi2dr0b1c122d0d0dr0ci28183b0bh2a"
+---
+
+An easy Slitherlink with a "0123" aesthetic theme. Have fun!

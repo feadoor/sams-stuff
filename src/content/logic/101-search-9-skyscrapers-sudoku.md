@@ -1,0 +1,14 @@
+---
+number: 101
+genre: "Search 9 / Skyscrapers Sudoku"
+baseGenres: [Sudoku]
+tags: [Variant]
+published: 2021-12-01T12:39:00.004-08:00
+difficulty: 5
+image: /grids/101.png
+solvers:
+  - name: "Penpa"
+    url: "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVZtb9s2EP7uX0EQ2Dcu07stfUvTpl+ydl0yFIUQGLTN2ERkydNL0jhIf3ufo+jYeik6DBgwyKJOj47P3fF4R1fNqrhvhOvSLwyFIyCJKHLM7bqeuQl1cN3oOlMJu1ayXG5YzH5j1/dP1bKUO1VW7LrlOm/qTVFCS27ZhdztMrWV+a9XT7mqhDhMTdg7iacsy+KR7Qqd1xWrCyZZfMZuNorlzXahSrbL5FKtmM5ZDbDV1vlKL2WtMAHYSle1zJeK3ZXF9kQLZPQSn/3ivcXvxE9reqXXuj4wr0u9YqXalapS5Ipki0ZnK52vWXEHDVmzjdLrTX3GLrIGpoumrvRKHSfXKsvYU9EYxHqPqQeaij3oSi8yxR43KmdZUdwTOeJu/TQcNgQYMytyxs6PbiyyYnnfhvyg1SNxy/yJVVuZZTB1tLNQG6wQ0/WZ+Hh5Ke5kVqlJSlnFdTtJucsF93C7/PYbb/PPvxk4vp087/9MnvfzJL19Efu/juJ18ozxQ/LM/RlPUj7loCMKwf2YgOgIBA4B/hGIvB4wnfamxEYjOAKu35/jBmZSeIK0vIjlFZkFfZ5Z2OeZRZ1ZCMs1wX1BcBHNDwU3e2j+Zv6eC48CoCnxAJ5SoNMBPCN4SDLzR0mMy0OSmEwOSWJa/aG2646Tux7R+CM48WAB+rjJ3Yh+8AP+gLwf4QkJH+EJx1fSjchunwdJuTSp8cx4g60o9r4Z35rRMWNoxiuj8w5J9NC5vCny7mGjT0PhxSAnOXaE77Q4nsL3WhxP4fsW94GHFg+BRxaPgFNiSZ4Bjy1/5MMWFtPYmsEWFsrY8mGrxfGErRbHE7Ys7gMPLR4CjyweAafdYmwBp6QbHg+cFneIH4ts5KAbl4NFNnIEGVVj5GnXHwdVa+RY+K6Ny0VcrtvKAfQDqx9AP7D6AfRP1ye0+qELGfVoZPh5GhdtBiPDz9D6ibPGp83gIWmfTeouzBiYMTIpnR36z8tkksIJ28Rer+n/C0FzRQPlVZHNq6a8w8nFE9N+hcHaQ4EnddlYBKfALtN5V02v86JUo58IVKv1mP6iKFdEfvLhESdDB6j+bmTZnbzU5TLrQnWpO++mIjvIVtabDrCQNf4XVBu96zLhKO06UMuui/Je9qxtjzG/TPhXbu7UE14oXJ+OpzjZfxL79+jgJ+eY2H/CVvk9ORxndF6lHB3e9AWjii6D5vAqfjbfSbpoQdeB/MHKEL9A7Dap/R9Jur8RnMy9MdNJ5NviAR637tD7stguEFPKT1al/WKdO9jANj//mdf+0WsSW69JGvGaXCSv25zOr/4Dp2MqRcqI8/M/Cp1ztT2HRvr+6Hnw7/r+P2skX22FFuVokQI+1GkXHS1Iiw9qEvig+sjgsACBjtQg0H4ZAhpWIsBBMQL7QT0Sa78kyat+VZKpQWGSqdPaTG8n3wE=&a=RZLLqQMxFEN7yfou7Pv71BJe/23ElgwPAmJsHUmZ5Pv9k//PZ68l85GjWza0paHD573EoZu+rVJQk4S6GDQkoCl6VY0+dZ5rkNdkrtbzNXkd9trrs818a3L27n2R903elX5/fe7kPJjryf4w+sPpi7c3kr4ocvG+fwx78/XlZk82fTl8rkW+NvNK6S8jX87eCvZWIt8buLMlFi5j4y4UUW/xGXwDz97b++amwZJ8+RngMmHJQuYZerm388y8YWflLSre1eCwF7jmXSsy28A1f75mQyeix2AZvuoJpEwCmIJzGtzMybx/tb8f"
+---
+
+This puzzle was borne out of a throwaway idea suggested by Prasanna Seshadri for a speed-setting competition on the Cracking the Cryptic Discord server. The idea was immediately vetoed by the other participants, on the grounds that none of them had ever heard of Search 9 and most had very little experience with Skyscrapers, but I decided to set a puzzle for Prasanna anyway, and this is the result.

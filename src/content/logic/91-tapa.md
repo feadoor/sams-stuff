@@ -1,0 +1,16 @@
+---
+number: 91
+genre: "Tapa"
+baseGenres: [Tapa]
+tags: [Classic]
+published: 2021-03-24T04:35:00.006-07:00
+difficulty: 3
+image: /grids/91.png
+solvers:
+  - name: "Penpa"
+    url: "https://swaroopg92.github.io/penpa-edit/?m=solve&p=1VRNb+M2EL37VxAEFmgBJpBky7F1y7pJL6nbrl0EgWAEtEzbQiTSS1H5kJH89gxHSvTlHnroAguZ4+HjaOaRmsfse861YK5jf77P4B+esePj8CZjHE71LGOTiIAs+YGzy9zslQ7Igqdkxg+HRKRcnt28SJExttjzjSCZSgWJRJJk4BKz54bwJCGZXdxUC1ulU6KkIEpDvp2SEPFyFikpRWQgCtjxczJLcpGRiEupDFlDZkzxxZsRLjdEi4MWmZAGagiSCLkz+4yoLU7XiYoecAZJMxHlJn78SFBxiCVG/pIfiFG/EhHv9uaDd661yuUmljuMiYDIOZkr4j17yM2SsoygeqxF8lJlPmd/Xl+zLU8yMQir41sNQupSRj0YLl29FYu3kFLmrgbH4ltwLO6DcPXKin9qd1K7i+AIdh4c6WhCA0g0gjcZHdEVo76LyLBGxg4iHpT6hIYWGjeAsQX8GrjwLeA10kwuuqWmmKWJuI7Xre46JcUm5PUZud60l2zYTzbs0XJHo85e3BEy/dwMHJWLB3aH9hqth3YJ58mKIdrf0DpofbQ3GHOF9hbtDO0I7RhjLuwXGQzCYSmW9uP/fJjty0WutzwSFHqRZiq5h77HeWB0LhhCMk/XQtMAm7qEEqUOSSwhrAHGO6lACaeWLCg2u1Pxa6U3nexPcBW0gPKyakFRrKOkDRkdt+YcFPzUQlJu9i1gzQ1cbNk+PrQzgajbBAxvU+QPvFMtrff8OqDPFEfoMW/M3IlV+jQoLlnxu+3y+i5gxd8g9T+CYm6VXt4KthkxyAP3qnZvcd16sxJ0HfDn4FshgXsHbnku9zcl8lcQFktGbZ2v+LZ1aaoegWrJw84jla5hMyFtHEe5kuUb9ZBXsa5V12VJd3GC7rCma92SrvW6dKv9/M90p6vX8kM4/+ma/QE3yHOlNaVruTU6CeATkgP0pLQqvKcuwHs6sgX7UgL0hJoA7QoKoL6mAOzJCrB/UZbN2hWXZdXVly3Vk5gt1VRZuBq8Aw==&a=VY7BDYRADMR64c2DJdlkqQXRfxuczeskNIKJ43Df2ziObf9lmGlOs8lhM8r8mos8h3maiwybkA/5kE+Z1J+aU37KT5n5NZrL/ymn5W65W5oLg6eCWTAKO04GnkCT0J5LLkykE9hT2pVrLZDms0GarvG1AzYa6cKy2F10F29Xbs9+/z3PCw=="
+  - name: "puzz.link"
+    url: "https://puzz.link/p?tapa/10/10/taaha9jbqh6h5jafmaakaaja9ka9mbqjaaha9hafj6h5t"
+---
+
+Here's a Tapa puzzle with a theme consisting of repeated pairs of clues.

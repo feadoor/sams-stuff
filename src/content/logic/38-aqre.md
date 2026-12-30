@@ -1,0 +1,16 @@
+---
+number: 38
+genre: "Aqre"
+baseGenres: [Aqre]
+tags: [Classic]
+published: 2021-03-23T00:33:00.006-07:00
+difficulty: 6
+image: /grids/38.png
+solvers:
+  - name: "Penpa"
+    url: "https://swaroopg92.github.io/penpa-edit/?m=solve&p=3VZNj9s2EL37Vwg6MwE/ROrjtk2TXtK0zW4RBMYi0NratRBb2khyNvEi+e15Q2kk2euiKIpeCsPEvBly+GbIoab9tM+bQigllBTWCikgCeekcNIKq2L/l8Pvquy2RRZcfMKSi323qZssuMx3wYv8/n5b7PLq2euvVdEKcbnJ10XQ1rsiWBXbbQsx6DZ5F+TbbdCScT0YbutmF9RVEdQN/N3VFWZ8fbaqq6pYdZgFdvnz4G1xV9ZVGzyU3Sao9rubommD3b7tAszs8rKC9yIoq3W5yv2qXb2vuqC+PdrseXC1KZqiX1jVXVB8KSHlQbOvaO6uhhE0yVtTgDq2LFb7rvyMWHo/dRPsq6MAkITyQCTAm8yfi6YDC0J59fXBbzjwu2vK9XPx26tX4jbftsViOeT1erEMVShCjb8Kr78fLr8vw1Co68Xj4W32ePiQLa+/icOfk5hM4mX2iPFN9hgaHWbekfJuRGgiUsQzhSOFmSkSUkSTIopJkUyK2CtmS1K/xE4KJeXJvkr6RbONlfLcZhsp7cnN/WjPblyFqJSP7b0fX/lR+/EKoYuD8ePPfpR+tH587ee8REa0dkJrkNFwCQEA7HuQAKQMUqENovDASADFQAGAew80gGFgABBDDyIAy8ACIJYegIFhBgYMLHuz8ObY4mBJ2JLAkrIljYWh7BGAIAzHA0GYiC0RLJYtFpaYLTEsCVsSNwcWYCBqkghgCMEkBmAIzoAOFAwUALtOJMCQKhOnAEMSTZyAwZBeExOdIfEmBgO6VB44eIuZQQSLY29IPBQcNix8JEbCoji9FI/kw4pxWByPtkh8zJYIFssWuhTR3MJJhIBpnHgkUVu+LhbXJeajj3H0MR99jKNP+CIluEgpX6QU2ZGcUbymRnI8kliPB4z0TgB0UqaDVEHBALeKU6XxPkPB3LCp400j0LFMJwLRiInSjY84BGyq0zEeWCaAsPmwtMM0PiyNw4KCXYMbH5aOwI0Py9dPNNYCHNCb0k+D64hdR9jU8aYORB0TdQiB7w4EpJeDw33TKbtOMW0CcJCygxR0UqaTIteK7w6+c2MxkQMj+Y5K3F7FtxffQqP55DROjp6mHsAb3x0IUwH6y8c1BwGsOeyEapvDTlAYkotJoswkl5kEHcV0FOhopqOJznj9wWAECt6mNfRScJlJ3CrFZUYlI8c3BGv4FYMAwAzwipmIvUVgYJmBBQPHCXFIiOOEOHpQmA4R5WcQAgBPwzNoLE+zoMPPIAR4G98DhOA4BAei47uDwWheo7GGH1UIALzGYI3lNRbBWQ7OIjjHwTkEF49vFb1iY53CmxyTCG96ZABv9NHqAbwZ9mbgLWJvEbxZ9oaOyvC7AwGbjq8lvXw+Hnyr3vkv1gs/Rn50/ksW0yd+sViiiqgtO/3Z/4OWmp/LfXObr4oQDU/Y1tsP7YCzrtkXwqv6pi/MfOfUq7Z1fb8tK0ybKcu7Cl3cWRMpi/Xdufk3dbM+8f6AFu5I0bfKR6pV2ay2x6quKY9w3jT1w5Fml3ebI8VN3qGtbjfl/bGnouqOCXT5McX8Y36y226K+dsi/BL6/5IaDaESaifT7HAhDr/0/Ro3nOLwB/rJX7PDG2on+9aT2ig/SUN8OYikfucnkPbF0PVJyG8GGeJ7iH1iPrzuNb9ny8OVCGmjn/xqEsNd/RlceyKEV/XuBtEsw1k+eku7X9cf99xkUmN40fO9PMPXTHxJ7OmSdIYuRfEf002vv/UnIf9RM//vm9+/fVa+DMVWN1O9za4S1GdqDtqztTXon5QX9E8KiTZ8WkvQniknaE8rCqqnRQXlk7qC7i9Ki7yeVhexOi0w2upJjdFW8zJbXi9+AA==&a=VY5BroUwDMTuwvotKG2a5CyI+1+Db7P6ErLaYcbqfR/jPI/fHwsOz2PIBa+PIVPavBpOk2kyTZbbdckp3a4t7YfOMA/z0BAatm/Ij9pSW7pKVpPj9MREazAI+uo3m4184970kl5yTa5FuegVDy18xaLoNVmjan40s+7j+d3/vucF"
+  - name: "puzz.link"
+    url: "https://puzz.link/p?aqre/11/10/agl8aklaallaal5a2l1al85a5ahbtblfl2l8l85a173483517457"
+---
+
+I find Aqre a very difficult type to set. The ruleset is surprisingly constraining, so I often find myself in a situation where the opening and middle to a puzzle work nicely but there's no satisfying way to finish it off. That originally happened for this puzzle, and I'm very pleased I eventually managed to find a rather nice way to conclude. I'm very happy with the result!

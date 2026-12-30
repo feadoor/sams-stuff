@@ -1,0 +1,16 @@
+---
+number: 34
+genre: "Yajilin"
+baseGenres: [Yajilin]
+tags: [Classic]
+published: 2021-03-22T14:13:00.004-07:00
+difficulty: 7
+image: /grids/34.png
+solvers:
+  - name: "Penpa"
+    url: "https://swaroopg92.github.io/penpa-edit/?m=solve&p=1VVdb9s2FH33ryAI7I0t9GE7tt4yL9lL1q1LhiIQDIO2GFutRHoUvTQK0t/ec0l1tuQMG9CnwRZ5dHh17yGtc938eZBWiTii72QiMOMzjSb+SmZTf0Xd5650lcrYvfxYVqUWlwe3MzZjt7JmC7nfV6qW+s3Nk1aNELc7WSjWmFqxjaqqBpC5nXRMY340rKH1oluDBmYssm2NllX1xGTxUW6UdkzqghVWPjLJmlJvK4Xn9ZtSO2UbtXGgWGXMHqmtOWx3mKmedlY1zDwwJPOUhbRSU7Sq9+4plH3LFtUBcRuptXFsDble1A/Jwte1ao80pIJS6EO9VpaS9qSXmqQ5K8vtzjEciyKKHih1UW6kQ2RRWtJq9Fvx6/W1eJBVo0Z5d6rLUc5jLniCK+bLL3xj6nXJv+T8KZwzeL4cPbe/Z8/tKsuXL6L94whnR3ibPfNJyrNU8OmFn+YTP8VRFOZ4HOY0LMeTuJtn3TzHjEzvukw5T1bQFpO6Zcg6oKjCgPLVsKcVdvQ3R5WHHKkYPkuKKK7HQV3O01V0ykFpj4PqOHvGeO/Haz8mfrzD8Yg29eNPfoz8OPHjjY+5wo6TWYzXPeFZgoyzRCTzacDzqUhjbAo4jeZHnALTMX3D444fR8DYiMcxYnBIHiPPGJv28QlwyJ/GM4H7I46xOV83goaQJ7mAFechv8cXIU8yhc5p0JCMZ8Cd/nQscH/EKWnARj/47S78OPbj1B/DBb1Do1GehhbQ/0z+fxzZamHqvWlKp8g/vDHVqjnYBzQWnjl7UMJTwdc8864MFHUUcvJpWLnVxqrXVohTxRbcSYoQvja2GOR+REvqEaEF96hNaTdVn3K27N1La81jj6ml2/WItXRo182u3PczoaH1BTjZlyg/yUG12m/ZEy8j/pn7K6c3T8Qz6k3zrL0U7c9k3WMrE+17NKdfsvaKelPOuUi933xQAnh1hB/8OqFFIOMI+B31B2DAe8BwLqubwPyW5e0d9UbR/uifJshr8xekBh10H7opiJPjCCvNoTCfDl1sTA3k0svtHvmmmUp1mkl+p5lg0ExoqLnb1HdrPv0HGAieL1/CTxH9x7+G0Na/v03+aw/53HnN2KPdTt4l0K9YDuzRW+f8mb/AnzmJCp6bCewrfgI7tBSoc1eBPDMWuH/wFmUd2otUDR1Gpc5MRqVOfZYvR18B&a=RZNbDgJBCATvst/zsfN8nMV4/2tYPfTExNAlCw1s9PN58luf9OQ8FOvherh1xfGeKK5FYRPaIvRMGCc0wlRY+rrUvvPzTXLPKb8lKX84d3MjfxnN2zzIzz+X10zuXWb0vfVoqcHyLs5n6rPrxZXZh8lV76OZ17/wvDgvrt5Nuetf6L3+4ub6isf1FzduO8zzxg2HyV1PcfNu8uiuacy5veLu9yCPdhkdniWP5n2k3bdIh33kfX3UN7yzdPguqetZ35dA3oVEi81rTdo9yBuR8F2It6kjVT8dyVuRqHEz0mMLBvTIMaBHL8faGRrRi61daBzxtmic4UKj6zjKN0Ez6kjM8Bv99kIzpmExowNZUTd5GnXQct1MMzZFdszFYsVcZMd7wWJFncQ/fDx2FEr0yxeWtGMycrr5v/w/3x8="
+  - name: "puzz.link"
+    url: "https://puzz.link/p?yajilin/b/10/10/s32i32s3241i41r32i31b1313f"
+---
+
+This was the first non-number-placement puzzle that I wrote, at a time when I was just beginning to solve non-Sudoku puzzles more seriously. I think the resolution to this puzzle is fairly interesting.

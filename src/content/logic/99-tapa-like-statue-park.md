@@ -1,0 +1,14 @@
+---
+number: 99
+genre: "Tapa-Like Statue Park"
+baseGenres: [Statue Park]
+tags: [Variant]
+published: 2021-12-01T12:15:00.002-08:00
+difficulty: 7
+image: /grids/99.png
+solvers:
+  - name: "Penpa"
+    url: "https://swaroopg92.github.io/penpa-edit/?m=solve&p=7ZZLb+M2EMfv/hQEgd6YQA9LtnTbTbtFgTTN1tmmqWEEtEzbQmTR1WOTKMh+9h2OlJiyxuilvdWGafqnIec/JIee8u9aFkq4nnAnIgiEI1x4T9xARBH03UnQNk73vkmrTMXsRu7lWZY+KDarZFUrdi2LB/Ghrra6iNlM7tiF3O8ztZP52eVzrkohrjOZKKZksmV6zaqtYtWjyr4qtld5pXdprlXJ1JNMquyZ6RxsU+BouCnS1Q/eBSvNT1mxVbpeqwKG9cauNMt1xcotBMRkztRqY75XOEW5N97Nc50k9T5VK7Z8xif2FGtd7EomWZnmm0wxXUA8G53LLHs+S3Seq6SCgTC/PGfX1ridfGZLxQoNiwEGumCFWmdofc4ushpMEpkb7zBLJdPc9moiMzLTfJUmMB5VZSrfVNvSLBV4x2HpptZ1CYuh6z0+SFSWgVr43QWZgCf2uE1hic0a2JHKg8dz8duVWMusVKN5t62L0Zy7XHAPPi5ffGtm3+acC3cxeml+j1+a+3i+eBXNl0N3Fr9AexW/8GDCYxgNLxgg+JgvBJ84yDyY7x0FrZmFXKc1c32bTZGNLeSGBnm2lR8Z5FhkjDJsmwA92v6m6M+eetqpslCEAmxv3hgFXHExFjxEEniG/GWRCGe6PpAgREVfDiQEP0A+HUjUhvaLRXwkNxYZY6yXFmkj+/NAXK/dhVsbTcYG3VnId3DgH28IdtDFfbyDffTGxt4TvL0S7mdceO/BE9g4JLBZPQKbGIYYl3GIQ7NPBD5hTesOad24K0OMx5PAtDUeJAL7JI5OYNplRLuMyBUMQnKS9uwRmJ5kYs7lEE/JFQym5BYHtMD2zBOY3LTQJXWHLukydEmXEV4rBCa3IXJIJZFDBt8mLIFJgZFHBh/55EGOfFqgT25xe1EMMZ2XEZ2X7d0yxAGtG++dAYbLhxTeXUoUJ726J/K+u8kofkLP9MT89BGFa5EMFzi5T8DpeH36KHXX7hGHW/cT3r0etjfwtyoaH9sfsXWwDbC9RJufsL3F9gLbMbYh2kywnb79Rb+ORnN/jNXc8A1F3f/clDdzPquLNZSGHEodXursvux+x1VRK9gyQHm9W6qCx1gztSjTep+lOZhZMN3kulDkIwNNPUrYL3WxOpr9EUq+HmgPTg8laZFkfVQVae+3LAr92CM7WW17YCkrqOfLbbrvzwS1Yl9AJfsS5YM88gal5Zuc1xF/4viBU++FYmLqyChuPovmZ1NuHSpN0XyGA/tr3Hw0JWVbc5rjjkaQPHDm37u3+Nz0LlroOtC/gn4IBQ1076DbS73mOp43N4IbPx9xtOnynf4KSlsd5neid0uIZc6t1WiflPVKP9SdrWty9kMrd0bI9Q9yTbeVa3rHcrt4jNx2F++huPvX5UbmDjB74PxzEW8Xgv/9xfTUpZouDtlmHSTARMYBJTOr44PkAj5II+NwmElAiWQCepxPgIYpBXCQVcBOJJaZ9Ti3jKrj9DKuBhlmXNlJNl+MvgM=&a=VY7LDYRADEN74cyBfGaS1ILovw3Wj9NKyBIv9tj3fdhlx/lTRxe60UJHanCD+IVCgmyQjY+QDZzJNRvlnRXSzbW4FtmCF56GNKQT5c0mNbQMZD6ilJv8zkI3NbrBWeuurhBI/acqUolUQerNJcvSgZFLbMvMWsaytZRgXcvCtpFvdJ04nvP++54X"
+---
+
+This puzzle was written for Logic Showcase 24 in the Puzzlers' Club Discord, for which the theme was to create puzzles making use of Tapa-like clues in genres that don't normally feature that style of clue. This is a Statue Park puzzle, a puzzle style that I've always found it awkward to create due to the somewhat heavy-handed feeling of the usual clues. The information provided by a Tapa-style clue suits my writing style much better and I had a lot of fun creating this puzzle.

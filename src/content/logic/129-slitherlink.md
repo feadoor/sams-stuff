@@ -1,0 +1,16 @@
+---
+number: 129
+genre: "Slitherlink"
+baseGenres: [Slitherlink]
+tags: [Classic]
+published: 2024-06-28T03:42:00.000-07:00
+difficulty: 6
+image: /grids/129.png
+solvers:
+  - name: "Penpa"
+    url: "https://swaroopg92.github.io/penpa-edit/#m=solve&p=1VVdb+I4FH3nV1h+Tkf5IEDz1mHbeekyH+2oqiJUGTCQaRKzjjNtg9rf3ntvYIkN+zBaaaRRyOVycr/s+Byqf2qhpRf4+IljD77hGvgx3eFoQLe/u24zk8uE3eSZWUudZ+Wjd1GbtdKAiYKNxWaTy0KUZ9cvpaw8b6zKUs4Nq1Qh2UZkumJqyZSGlJUqRZ6/MLH4IeayNGyhTMWMYkulCyZYlZWrXLJSlWdZaaSuoA5ALFdq84GN81pWLCsX2VwYyWAaVtbFTGqsLxcreFjVWqsaIiAJn88hBRxhGCwYhtEGY/EJlfQ+X115S5FXspfuljvtpTziHg/gDvn0jc9VMcv4W8qxwzOgfNrbNt+SbfOQpNNXr/l+cEcH9ybZgp0kWx4NeJJCLdhiqDr1eDREABrsgX7sRPQppRtxjgDMtQfi0AVGTo1B4NQYRE7KwO0ypKJdwB1sSF06NYY0WCdiRIvrAm5K4FOI30Xc4YPAnS0I3MJB6LuVQ1piNyt0Ny6IaJHd7lHfzWrfUDer725e0L4jC3H3Iohpwm6v9jV1s2LK+rc7HJqAjs492SuyIdlbOFleE5H9i6xPNiZ7TTGXZO/Ijsn2yQ4oZohns9dLo5bx9hX/eRiS9RJoySagHyIHco5VsVFVZiSylFcqfwBJWILY8IR47hHWyoYFoR6Attlx2apUWp58hCAqAk+Mrq3wmdILLH7An0D0rORWgC1onul5bkNGZ9ZvAdr2ZCGFMGsLmAkDYl2ts41dCbTWHsAIe/niUTjdisOKX3v8mdOdRrDtEQrgedJceM2n9jDv1dJrvoIC/p00ExTAlMOhppNJ5zsE9/Lg3tFz9Ma78++DP9n54N6D2+7Kw3WLfEnS5hYF2Gs+Uja6vFA/YVBKo9+tYAPQ2Yz2SVUv1GO9pxtS7YLG3aWcmDk6zIxuOzN6J2bGpfzvmQ9/Ms6459PX9jX4v/Tv8xvk5HlHNKVPcg3gE3QD9CStdnjLLBs/YhE2PCYSoCe4BKhLJ4COGQXgEakA+w9eYVWXWjiVyy5sdUQwbNXlWDrtvQM=&a=RZRRjsQgDEPvMt/9aG0o9Cyrvf811hkeXWmkWCg8myqZn5/fo34fXdehS8f1OZZWRyvnRju6oVv07unRN/qOHugRPdHzkOGHLT/o9Iv+0u1E5664myrt/id36UmVL3QyN/LER408TmaTuXTDK2dq8JNFnTfGX53+Vj0wS3f6w345YaiRLVU3nPB00xOeOpxUdbKlqu+evHfwlviow0zVgHkn201P6UHOnOnm26ZqwE8WDfjJornvFpNvWHrCz5kmzGTRgJmqCTNZXt/46IETHz3w46OH9866C7/0Ayc+mrsn3+ThvfHxCTNsn3iF7ZP+sH3SH56v3Z/vtjnRZp6LZ+bWZ3H2eTQzXGdmhn369f1q5rn8fS1++VvrXeXv7MzSYbI75e/M9NLt3ys+ZoaLbXakqtmR8nHm9avjY5NB4Wx+aXM3PmaPqrqRJ7tjduerG/ycucFPFme+l07m7RtPdzjxMTtb1expVbMv5fnywzazXWyzR1XNbBfbnf5Us4NVX2YYZu+qrrvrT6t+v38="
+  - name: "puzz.link"
+    url: "https://puzz.link/p?slither/10/10/l2bg2bd8c6d6bc3cg2dr0cg1cd6d5b8dd2ag3bj"
+---
+
+Here's a moderately tricky classic Slitherlink with a few thematic deductions. Enjoy!

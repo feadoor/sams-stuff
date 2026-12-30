@@ -1,0 +1,13 @@
+---
+import Layout from '../Layout.astro';
+export function getStaticPaths() {
+  return ['hunts','writing'].map(section => ({params:{section}}));
+}
+const title = Astro.params.section === 'hunts' ? 'Hunt puzzles' : 'Writing';
+---
+<Layout title={title}>
+  <section class="intro">
+    <h1>{title}</h1>
+    <p>No entries yet. <a href="/">Browse logic puzzles →</a></p>
+  </section>
+</Layout>
