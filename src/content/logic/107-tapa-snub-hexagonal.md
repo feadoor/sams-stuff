@@ -4,7 +4,6 @@ genre: "Tapa (Snub-Hexagonal)"
 baseGenres: [Tapa]
 tags: [Variant]
 published: 2022-03-29T02:18:00.005-07:00
-difficulty: 4
 image: /grids/107.png
 solvers:
   - name: "Penpa"

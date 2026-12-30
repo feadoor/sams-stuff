@@ -4,7 +4,6 @@ genre: "Dissected Loop"
 baseGenres: [Balance Loop, Masyu, Ovotovata, Yajilin]
 tags: [Dissected, Variant]
 published: 2021-03-23T04:19:00.007-07:00
-difficulty: 8
 image: /grids/56.png
 solvers:
   - name: "Penpa (pieces)"

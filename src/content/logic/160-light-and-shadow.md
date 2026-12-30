@@ -4,7 +4,6 @@ genre: "Light and Shadow"
 baseGenres: [Light and Shadow]
 tags: [Classic]
 published: 2025-10-07T13:16:00.000-07:00
-difficulty: 4
 image: /grids/160.png
 solvers:
   - name: "puzz.link"

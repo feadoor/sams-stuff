@@ -4,7 +4,6 @@ genre: "Yajisan-Kazusan"
 baseGenres: [Yajisan-Kazusan]
 tags: [Classic]
 published: 2024-07-04T06:40:00.000-07:00
-difficulty: 5
 image: /grids/145.png
 solvers:
   - name: "Penpa"

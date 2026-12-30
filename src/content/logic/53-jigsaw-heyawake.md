@@ -4,7 +4,6 @@ genre: "Jigsaw Heyawake"
 baseGenres: [Heyawake]
 tags: [Dissected, Variant]
 published: 2021-03-23T03:38:00.002-07:00
-difficulty: 6
 image: /grids/53.png
 solvers:
   - name: "Penpa"

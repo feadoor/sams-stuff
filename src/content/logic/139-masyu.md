@@ -4,7 +4,6 @@ genre: "Masyu"
 baseGenres: [Masyu]
 tags: [Classic]
 published: 2024-06-28T11:33:00.000-07:00
-difficulty: 9
 image: /grids/139.png
 solvers:
   - name: "Penpa"

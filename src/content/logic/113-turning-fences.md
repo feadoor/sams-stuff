@@ -4,7 +4,6 @@ genre: "Turning Fences"
 baseGenres: [Turning Fences]
 tags: [Classic]
 published: 2022-03-29T14:09:00.005-07:00
-difficulty: 9
 image: /grids/113.png
 rules: "Connect some pairs of orthogonally adjacent dots to form a single non-intersecting loop. Clues indicate the number of turns the loop makes on the four surrounding dots."
 solvers:

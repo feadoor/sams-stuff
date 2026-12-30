@@ -4,7 +4,6 @@ genre: "Star Battle"
 baseGenres: [Star Battle]
 tags: [Classic]
 published: 2022-03-31T08:10:00.005-07:00
-difficulty: 6
 image: /grids/119.png
 solvers:
   - name: "Penpa"

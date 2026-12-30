@@ -4,7 +4,6 @@ genre: "Cave"
 baseGenres: [Cave]
 tags: [Classic]
 published: 2021-03-28T08:01:00.003-07:00
-difficulty: 5
 image: /grids/93.png
 solvers:
   - name: "Penpa"

@@ -4,7 +4,6 @@ genre: "Tapa-Like Statue Park"
 baseGenres: [Statue Park]
 tags: [Variant]
 published: 2021-12-01T12:15:00.002-08:00
-difficulty: 7
 image: /grids/99.png
 solvers:
   - name: "Penpa"

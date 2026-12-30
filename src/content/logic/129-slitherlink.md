@@ -4,7 +4,6 @@ genre: "Slitherlink"
 baseGenres: [Slitherlink]
 tags: [Classic]
 published: 2024-06-28T03:42:00.000-07:00
-difficulty: 6
 image: /grids/129.png
 solvers:
   - name: "Penpa"

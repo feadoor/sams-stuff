@@ -4,7 +4,6 @@ genre: "U-Bahn"
 baseGenres: [U-Bahn]
 tags: [Classic]
 published: 2025-01-23T02:50:00.000-08:00
-difficulty: 7
 image: /grids/151.png
 solvers:
   - name: "Penpa"

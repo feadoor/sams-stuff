@@ -4,7 +4,6 @@ genre: "Aqre"
 baseGenres: [Aqre]
 tags: [Classic]
 published: 2021-03-23T00:33:00.006-07:00
-difficulty: 6
 image: /grids/38.png
 solvers:
   - name: "Penpa"

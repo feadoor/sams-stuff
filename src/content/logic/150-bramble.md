@@ -4,7 +4,6 @@ genre: "Bramble"
 baseGenres: [Bramble]
 tags: [Classic]
 published: 2025-01-23T02:42:00.000-08:00
-difficulty: 6
 image: /grids/150.png
 solvers:
   - name: "Penpa"

@@ -4,7 +4,6 @@ genre: "Turning Fences"
 baseGenres: [Turning Fences]
 tags: [Classic, Giant]
 published: 2025-01-23T02:56:00.000-08:00
-difficulty: 9
 tall: true
 image: /grids/152.png
 solvers:

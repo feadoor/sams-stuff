@@ -4,7 +4,6 @@ genre: "Tapa"
 baseGenres: [Tapa]
 tags: [Classic, Giant]
 published: 2021-03-24T04:38:00.005-07:00
-difficulty: 7
 tall: true
 image: /grids/92.png
 solvers:

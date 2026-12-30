@@ -4,7 +4,6 @@ genre: Hinge
 baseGenres: [Hinge]
 tags: [Classic]
 published: 2025-06-28T16:18:00+01:00
-difficulty: 6
 image: /grids/159.png
 solvers:
   - name: puzz.link

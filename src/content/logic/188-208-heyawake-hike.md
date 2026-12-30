@@ -1,6 +1,5 @@
 ---
 title: Heyawake Hike
-difficulty: 6
 baseGenres: [Heyawake]
 tags: [Classic, Pack]
 published: 2026-12-30T21:02:33Z

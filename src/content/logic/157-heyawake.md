@@ -4,7 +4,6 @@ genre: "Heyawake"
 baseGenres: [Heyawake]
 tags: [Classic, Giant]
 published: 2025-06-19T04:59:00.000-07:00
-difficulty: 10
 tall: true
 image: /grids/157.png
 solvers:

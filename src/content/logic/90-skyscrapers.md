@@ -4,7 +4,6 @@ genre: "Skyscrapers"
 baseGenres: [Skyscrapers]
 tags: [Classic]
 published: 2021-03-24T04:30:00.004-07:00
-difficulty: 9
 image: /grids/90.png
 solvers:
   - name: "Penpa"

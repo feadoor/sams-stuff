@@ -4,7 +4,6 @@ genre: "Yin-Yang"
 baseGenres: [Yin-Yang]
 tags: [Classic]
 published: 2021-12-01T08:31:00.002-08:00
-difficulty: 4
 image: /grids/98.png
 solvers:
   - name: "Penpa"

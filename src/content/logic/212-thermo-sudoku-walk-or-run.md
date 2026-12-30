@@ -1,0 +1,15 @@
+---
+number: 212
+genre: "Thermo Sudoku (Walk or Run)"
+baseGenres: [Sudoku]
+tags: [Variant]
+published: 2026-12-30T21:23:21Z
+image: /grids/212.png
+solvers:
+  - name: SudokuPad
+    url: https://sudokupad.app/aphuh10h99
+  - name: Penpa
+    url: https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVVdb+M2EHz3ryAIBGiB7UFcSrSktzRp+pJe7y4pgkIQAlphYjWSmFLUJZHh++0FKeZDsYsUKAoUtterITk7JD3rfrjStwNkkEGSQAQMGCRJ5D9p7N5ReJ3XtlE5OV8r02py5teR7y5kc0u0IV+G7ns4HOxam5ycyZYcybu7RrWy++H0sVM9wKdGVopI0g3tShlybXRLGLGaZKTurCZKVmtSqaYhvSZ2LS1RX5V5JEbfH+ARqXQztB2R3RUx6qbWHal0Z2Xd9dPKQKseZGWbR6K7Sn04wOMDPD5sdHdDJLFeeausMo5wWtCTdugt6a2p/bq6q4ySvZr02bUiq6FZOZkut/VdID3RZqr7hrW2/TOzqt3gC6W0RJJ72dy6ia2SXd3dhJ06pqv6+loZ1VWKrJS9V6oj8uoPWanOPlPWvWNpdW8JOhb9lt4M3bvsE0mjpGP5AL+enMC1bHq1KMJdl4uCMgoUKVBGy2+097dNv3k4Kxeb8Uu+GS/zotzC+NtLepZvtjB+9JH5+LuPJz6ij+d5UfAIMIOYQRKXUMQIMQfOgPMSiiSBREAcQyzcUwqp+05TEFhCwROIUxCRgxAYc0kWA4tSl3BIIxAuZYwDYwgMY2DoVjKeAONLYJgAQ+GRFBjPgOESGIvLEkaeFyWMxz5GPiY+nnrpP+UbylIBLMtojkBZlgEy9DkyBMRkyjEB5OmU8xQwYVOeMEART7mIAZfLKV8uAbNoyrMIeMQn/jQDjAJ/hIAs8LMEEAM/poBx4I8ZYBL4kxhQBH6xBEwDf+rOnodaHHgkAo/TH3DkgBh4MJ7vC5/mC0AM/Lic68Es5BkgD3XdnfOgU7hzCPsSCChCXcHn5yNCXZEAilBXiPm+RKgrUkAR6ooMcOnqbmG88Fd35GPso/BXunQ/2cWiwNQ3vdev5P+FODueDeZaVooCDZ33ozatbF6ej1RnjaLlYkN73Vz2YX7unQ0em5oIza0ZAtJofdfU3XxafdNpo/YOOVBd3eybv9LmypG/GriXTTMD+j8HaeaLq9pUzRyypp49S2P0/QxppV3PgJW0tlH9ur6bM6nOzgVYOZcob+Wbau3LnrcL+kD9p3C/UWCx63xZPh7C+HM+a5Ewfs434y/5U6d0rbCgFJjvHX4qlq6BPKcXftxlRxPoWtn4MeSl65wFnU7n8nRCPuXFeA7UVfvRr3YpbfVXRYMa91zpdlU74NWhTCNB21OJLYyH74nmL6L5s2i+XzT+96KzchsuxV8Q/bd/RP+k47/bQh6C5bTZ6zptno03R/c6LOA7JtNm106u4K6jtNlnKm12fKXNHmtps+subf7OYI71rcecqrc2c6V2nOZKvTZbUf4F&a=RZLbjcMwDAR7ybc+xJdE1hKk/zYO3klwgIGFxdVwSfv9/qz/52V7r3itl21bJj2rpHeltFdLZ91Hba+R2nKpc9+C+5brSIdz3/j8y3eH54HPkz5e8P3A90uOcHwR1COpR8GLQ5/4+Zt+MXBzq58zho9osVUM091wXf12iBQ4SpwgTppq6aplqJaMmiV0fp3sLVvMZAtF6CreWHHhLALXCH2Ie0zo42p7LjWYhxkui70ku3yGG2p0U5Rb6tBM26bDxtk4m2m7xGyS9RWzSTZMO8wwfKfBOcwwbHeeZM+P9fkD
+---
+
+The fourth of four puzzles I wrote for a Secret Santa puzzle exchange in 2025. My giftee asked for "hard to very hard" variant Sudoku puzzles, so I wrote a set consisting of twists on common variants, a style that is very much in my wheelhouse.

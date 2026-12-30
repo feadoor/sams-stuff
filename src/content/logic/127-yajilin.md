@@ -4,7 +4,6 @@ genre: "Yajilin"
 baseGenres: [Yajilin]
 tags: [Classic]
 published: 2023-03-07T05:40:00.001-08:00
-difficulty: 4
 image: /grids/127.png
 solvers:
   - name: "Penpa"

@@ -4,7 +4,6 @@ genre: "Look-Air"
 baseGenres: [Look-Air]
 tags: [Classic]
 published: 2021-03-23T00:54:00.009-07:00
-difficulty: 5
 image: /grids/39.png
 solvers:
   - name: "Penpa"

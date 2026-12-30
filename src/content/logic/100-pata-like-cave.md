@@ -4,7 +4,6 @@ genre: "Pata-Like Cave"
 baseGenres: [Cave]
 tags: [Variant]
 published: 2021-12-01T12:32:00.006-08:00
-difficulty: 5
 image: /grids/100.png
 solvers:
   - name: "Penpa"

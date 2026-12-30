@@ -4,7 +4,6 @@ genre: "Kakuro"
 baseGenres: [Kakuro]
 tags: [Classic]
 published: 2022-04-04T01:44:00.006-07:00
-difficulty: 9
 image: /grids/124.png
 solvers:
   - name: "Penpa"

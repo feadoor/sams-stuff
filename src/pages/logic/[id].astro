@@ -1,7 +1,6 @@
 ---
 import { getCollection, render, type CollectionEntry } from 'astro:content';
 import Layout from '../../Layout.astro';
-import Rating from '../../Rating.astro';
 import { genres } from '../../genres';
 import { describePost } from '../../logic';
 
@@ -24,10 +23,7 @@ const paragraphs = (text: string) => text.trim().split(/\r?\n(?:[ \t]*\r?\n)+/).
   {collection && (
     <section class="collection post-intro">
       <span class="number">{numbers}</span>
-      <div class="puzzle-heading">
-        <h1>{title}</h1>
-        {data.difficulty !== undefined && <Rating value={data.difficulty}/>}
-      </div>
+      <h1>{title}</h1>
       <Content/>
       <h2>Shared rules</h2>
       {paragraphs(data.sharedRules).map(rule => <p>{rule}</p>)}
@@ -36,17 +32,11 @@ const paragraphs = (text: string) => text.trim().split(/\r?\n(?:[ \t]*\r?\n)+/).
   {puzzles.map((p,i) => (
     <article id={`puzzle-${p.number}`}>
       {collection ? (
-        <div class="puzzle-heading">
-          <h2>#{p.number} · {p.part ?? p.genre}</h2>
-          {p.difficulty !== undefined && <Rating value={p.difficulty}/>}
-        </div>
+        <h2>#{p.number} · {p.part ?? p.genre}</h2>
       ) : (
         <div class="post-intro">
           <span class="number">{numbers}</span>
-          <div class="puzzle-heading">
-            <h1>{title}</h1>
-            <Rating value={p.difficulty}/>
-          </div>
+          <h1>{title}</h1>
           <Content/>
         </div>
       )}
@@ -83,7 +73,7 @@ const paragraphs = (text: string) => text.trim().split(/\r?\n(?:[ \t]*\r?\n)+/).
 <script>
   const params = new URLSearchParams(location.search);
   const catalogue = new URL('/', location.origin);
-  for (const key of ['genre', 'tag', 'difficulty', 'sort']) {
+  for (const key of ['genre', 'tag', 'sort']) {
     const value = params.get(key);
     if (value) catalogue.searchParams.set(key, value);
   }

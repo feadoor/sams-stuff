@@ -4,7 +4,6 @@ genre: Norinori
 baseGenres: [Norinori]
 tags: [Classic]
 published: 2024-07-04T14:49:00+01:00
-difficulty: 3
 image: /grids/146.png
 solvers:
   - name: Penpa

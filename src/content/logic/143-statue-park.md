@@ -4,7 +4,6 @@ genre: "Statue Park"
 baseGenres: [Statue Park]
 tags: [Classic]
 published: 2024-07-04T06:23:00.000-07:00
-difficulty: 3
 image: /grids/143.png
 solvers:
   - name: "Penpa"

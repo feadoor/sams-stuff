@@ -13,7 +13,6 @@ const post = z.object({
 const puzzle = z.object({
   number: z.number().int().positive(),
   genre: z.enum(Object.keys(genres) as [keyof typeof genres, ...(keyof typeof genres)[]]),
-  difficulty: z.union([z.number().int().min(1).max(10), z.literal('?')]).optional(),
   part: z.string().optional(),
   image: z.string(),
   tall: z.boolean().optional(),
@@ -26,7 +25,6 @@ const logic = defineCollection({
   schema: z.union([
     post.extend({
       title: z.string(),
-      difficulty: puzzle.shape.difficulty,
       sharedRules: z.string(),
       puzzles: z.array(puzzle).min(2),
     }),

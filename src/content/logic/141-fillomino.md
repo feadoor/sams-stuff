@@ -4,7 +4,6 @@ genre: Fillomino
 baseGenres: [Fillomino]
 tags: [Classic]
 published: 2024-06-28T22:02:00+01:00
-difficulty: 4
 image: /grids/141.png
 solvers:
   - name: Penpa

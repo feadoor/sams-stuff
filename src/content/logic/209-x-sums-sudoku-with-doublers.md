@@ -1,0 +1,15 @@
+---
+number: 209
+genre: "X-Sums Sudoku with Doublers"
+baseGenres: [Sudoku]
+tags: [Variant]
+published: 2026-12-30T21:23:18Z
+image: /grids/209.png
+solvers:
+  - name: SudokuPad
+    url: https://sudokupad.app/wsof5erozt
+  - name: Penpa
+    url: https://swaroopg92.github.io/penpa-edit/?m=solve&p=zZVNb+M2EIbv/hUEgdxmA5GUZEm31Gl6SdNtkyJbGEbAyLRNrCS6JJUPGd7fXpCiEyn2oiiKAkUiYvRwNPNypBmbdqm+tkCI+08SiIAAgTSN/EUI9ZejEURwJ20lCvTl021bG3Trn0XP0m7QpWofK6ENXLR2o3SBbnmNZny7rUTNm0/Xr40wAJ8rXgrEUdPWj0KjlVY1IsgqlCPZWIUELzeoFFWFjEJ2wy0ST0K/Iq2ez+gMlapq6wbxZom0WEvVoFI1lsvG9E+GsOKFl7Z6RaopxfkZvTyjl7OqFQap1hq5FMhuBFpruURci8NhSudRuK1XJJulLLntHU1bI7Xy5kpqY9GXkMcgI0SDeKWatd8uldbCbFWzlM3aaUZKB81O/fNGuHRImkEwH1kZcYgZ9N5Lu5HNWGiOln2RfYXMObrzAaUZHFiMfJBs+sJ8r34Ourth9YYvhW+3gmszqqgLykdpvJLD40e7TmCpGld4LZYu7oY/HXQiaQ1qTcsr9MSrVqCV0v7U21ZvXVnUChlupVm9upoO39U5/HJ1BSteGTGZE//ZksVkjgkGTDFgghffsPGfKP7mcb6Y7Lrfil33UMwXe+h+fzezd/O22O2huyl2mMW4mGNCMRAfDjBLHKFDknsf9k6m1JF44DOdOpK8g9y7kAEhzCOaDlDsH4vjAco8yoYkc4RFA5RHPtRb9D10xJ/pD79e+ZX69a6YL6Bjfr30a+TXxK/X3ufHYodpGgGdJriggOk0AepyODuPgEU9Z1ECjPac0QgYC5wlwJLAkwhYGniaAMsCzyJgeYifMqDTLOTKgOYs5GLAoizkyoBRFnIxYCxwlgFLAk8YsDTwNAOWBZ4xYPkhDgUWBR65+HGw4/G5ojTYKbBoGuzpWE+UBzsHRsK5SASMkN6Op8Di4B9nwOLgH+fj+iTBPyHAEhpsOj5XEnQmMbAk6ExcnZ3OPXT3/tXN/Br7NfWvdOq+8clkHmdAPvxN/1/EtXL4gblRuuYVhsP9TDRWC7yY7LBR1YNp9YqXAhd+FoBn/TDChdVtIJVS20o2Yze5bpQWJ7ccFMv1Kf9HpZcu+GDjmVfVCJg/W67HD5dSl9UYWS1H91xr9TwiNbebEXjk1lbCbOR2HEk0dizA8rFE/pV/yFa/n3k/wS/YX3MKNAWSuVmZF90FdD8Vo6EK3a/Frvu56G7crJxjDMTPCu9EF25gvJn3ft9Zsx6SaOFma28v3Eia474uD9c9+VzMuzvALs8P/mln4lo9CRx0uPtS1Y/SgUE5+p0w8Q8p9tBdeLmHjROi2bto9iaanRZN/3vR+WLfv47oH/1c/fsx/7dz4yV0nNInm07pt74b05MNFvhRjyl93E0u4XFDKX2qp5Q+aiulT3SW0sfNpfT3+stF/dhiTtXHLnOpjhrNpRr22nwx+Qs=&a=RZJLCsNADEPvkrUX4799ltL7X6NEGigEDOOnp2TI5/OV//PoObKPPHpUEnOkMVfqnXrEMe9ejby6GGbIYKYEZom+05y8BXlLclbkrNljc/nb54deV/b63fvSF3cfSl8YuXB64/ZF0h9Fbzq5DJ5nksuiL/tyw55c9tZhTyn9NeRqed6H5630tTHXzp4O+jrZ3+yLQTwW6TyAUpFNA5IOYwaCmejNgra4q0Cg+K1VIKvhvC9aC1mzoXlrPTxcBOaAHIVlDOQ4yAnIJlE0hdrlXW/AstwtL3obuR2od6Wf91f7/gA=
+---
+
+The first of four puzzles I wrote for a Secret Santa puzzle exchange in 2025. My giftee asked for "hard to very hard" variant Sudoku puzzles, so I wrote a set consisting of twists on common variants, a style that is very much in my wheelhouse.

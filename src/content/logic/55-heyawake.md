@@ -4,7 +4,6 @@ genre: "Heyawake"
 baseGenres: [Heyawake]
 tags: [Classic]
 published: 2021-03-23T04:05:00.004-07:00
-difficulty: 6
 image: /grids/55.png
 solvers:
   - name: "Penpa"

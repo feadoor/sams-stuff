@@ -4,7 +4,6 @@ genre: "Tower Defence"
 baseGenres: [Tower Defence]
 tags: [Classic]
 published: 2021-03-22T08:39:00.007-07:00
-difficulty: 5
 image: /grids/10.png
 solvers:
   - name: "Penpa"

@@ -4,7 +4,6 @@ genre: "Simple Loop"
 baseGenres: [Simple Loop]
 tags: [Classic]
 published: 2024-06-28T04:16:00.000-07:00
-difficulty: 4
 image: /grids/131.png
 solvers:
   - name: "Penpa"

@@ -8,7 +8,6 @@ puzzles:
   - number: 116
     genre: Fillomino
     part: "Fillomino #1"
-    difficulty: 4
     image: /grids/116.png
     solvers:
       - name: Penpa
@@ -18,7 +17,6 @@ puzzles:
   - number: 117
     genre: Fillomino
     part: "Fillomino #2"
-    difficulty: 7
     image: /grids/117.png
     solvers:
       - name: Penpa
@@ -27,4 +25,4 @@ puzzles:
         url: https://puzz.link/p?fillomino/10/10/h4h1k5j4h2-14h24h4j1h4h1h3j4l3j4h5h3h1j3h22h-141h1j5k3h3h
 ---
 
-These puzzles are intended to be solved in the order presented. In particular, without knowledge of how the solve proceeds for the first puzzle, the opening realisation for the second puzzle is unfair to expect of a solver. The difficulty ratings take this into account - the difficulty rating of the second puzzle assumes that you have (recently!) solved the first.
+These puzzles are intended to be solved in the order presented. In particular, without knowledge of how the solve proceeds for the first puzzle, the opening realisation for the second puzzle is unfair to expect of a solver.

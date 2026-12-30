@@ -4,7 +4,6 @@ genre: "Akari"
 baseGenres: [Akari]
 tags: [Classic]
 published: 2021-03-24T04:27:00.003-07:00
-difficulty: 5
 image: /grids/89.png
 solvers:
   - name: "Penpa"

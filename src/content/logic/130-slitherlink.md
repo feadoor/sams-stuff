@@ -4,7 +4,6 @@ genre: "Slitherlink"
 baseGenres: [Slitherlink]
 tags: [Classic, Giant]
 published: 2024-06-28T04:07:00.000-07:00
-difficulty: 4
 tall: true
 image: /grids/130.png
 solvers:

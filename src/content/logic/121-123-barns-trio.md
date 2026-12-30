@@ -8,7 +8,6 @@ puzzles:
   - number: 121
     genre: Barns
     part: Barns T
-    difficulty: 1
     image: /grids/121.png
     solvers:
       - name: Penpa
@@ -18,7 +17,6 @@ puzzles:
   - number: 122
     genre: Barns
     part: Barns L
-    difficulty: 4
     image: /grids/122.png
     solvers:
       - name: Penpa
@@ -28,7 +26,6 @@ puzzles:
   - number: 123
     genre: Barns
     part: Barns S
-    difficulty: 6
     image: /grids/123.png
     solvers:
       - name: Penpa

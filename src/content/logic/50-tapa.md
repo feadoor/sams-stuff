@@ -4,7 +4,6 @@ genre: "Tapa"
 baseGenres: [Tapa]
 tags: [Classic]
 published: 2021-03-23T02:57:00.009-07:00
-difficulty: 3
 image: /grids/50.png
 solvers:
   - name: "Penpa"

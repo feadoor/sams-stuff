@@ -1,6 +1,5 @@
 ---
 title: UKPA Yajilin Contest
-difficulty: 7
 baseGenres: [Yajilin]
 tags: [Classic, Pack, Variant]
 published: 2026-12-30T20:38:46Z

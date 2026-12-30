@@ -4,7 +4,6 @@ genre: "Shakashaka"
 baseGenres: [Shakashaka]
 tags: [Classic]
 published: 2022-03-30T02:18:00.003-07:00
-difficulty: 5
 image: /grids/115.png
 solvers:
   - name: "Penpa"

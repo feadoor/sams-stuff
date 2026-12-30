@@ -4,7 +4,6 @@ genre: "Simple Loop"
 baseGenres: [Simple Loop]
 tags: [Classic, Giant]
 published: 2025-06-19T04:50:00.000-07:00
-difficulty: 7
 image: /grids/156.png
 solvers:
   - name: "puzz.link"

@@ -4,7 +4,6 @@ genre: "Skyscrapers"
 baseGenres: [Skyscrapers]
 tags: [Classic]
 published: 2021-03-22T05:52:00.009-07:00
-difficulty: 7
 image: /grids/2.png
 rules: |-
   Place a number from 1 to 6 into each cell of the grid so that every row and column contains each number exactly once.
